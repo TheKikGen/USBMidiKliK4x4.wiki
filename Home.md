@@ -1,7 +1,7 @@
 ## Downloading the STMDuino firmware to the Miditech/Midiplus board
 
 You need to modify the board to enable the internal bootloader of the STM32F103.  
-- Start by unscrewing the front plate of the case, and remove the board from the case.
+- Start by unscrewing the front plate , and remove the board from the case.
 
 ![](https://4.bp.blogspot.com/-D3VeugwIMbw/WsJSw_8fHqI/AAAAAAAAAPk/yC9BJ_MansEJhw-oaxW03oNogW7kZs_zQCLcBGAs/s1600/midi4x4-mod-motherboard.jpg)
 
