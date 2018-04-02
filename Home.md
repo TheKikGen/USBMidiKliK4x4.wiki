@@ -18,6 +18,7 @@ You need to modify the board to enable the internal bootloader of the STM32F103.
 - Launch STM Flash loader demonstrator (if you don't have it , check the ST Micro. web site) and reset the Miditech/Midiplus board by by touching the RST tap point and the ground (for example the USB plug shield). As the chip is in bootloader mode, you will, or hear nothing...
  - Connect TTL RX 1/TTL TX1  from the Miditech/Midiplus board to the TTL RX/ TTL TX of your serial USB converter. You can solder 2 wires to the pads clearly labelled on the board it self, or just hold the wires with the left hand and do the rest with the right one !
 - Choose the serial port corresponding to your Serial to TTL interfacein and click on "Next"
+![](https://4.bp.blogspot.com/-S5z6gNUiPXI/WsJXgM79kNI/AAAAAAAAAQA/EnFSIlqGio8B5EYov3wk-oQGlsS8J2WcQCLcBGAs/s640/midi4x4-mod-motherboard-RX1-TX1.jpg)
 
 **At this point, it is still time to stop. After that step, not return possible  !!!!!**
 ![](https://2.bp.blogspot.com/-ekhkA25upjY/WsJKxDCeFUI/AAAAAAAAAOs/FkcqwjEljZ0vboR_goHbhZauEuk5ugwtACLcBGAs/s1600/STMFlash_screenshots.jpg)
