@@ -12,7 +12,7 @@ You need to modify the board to enable the internal bootloader of the STM32F103.
 - Solder a wire to the Boot0 pin, and another to the VCC 3,3V pin.  Connect the wires together. This can be removed after the STMDuino bootloader download
 
 ![](https://1.bp.blogspot.com/-_HvsfT7-cGY/WsJTAQuboPI/AAAAAAAAAPo/GQ31qRw4aAQFegQFnItUPSiAW9bqBO1CwCLcBGAs/s1600/midi4x4-mod-motherboard-boot0.jpg)
-
+![](https://1.bp.blogspot.com/-mGHWGv4Vu3E/WsLGrVpr6NI/AAAAAAAAAQQ/p7v1drTrzXkuh9kqi4jwRSyoZUoOuPyrwCLcBGAs/s640/Boot0Mod_wires.jpg)
 - Plug your TTL to Serial USB  stick
 - Plug the Miditech/Midipplus board into the USB
 - Launch STM Flash loader demonstrator (if you don't have it , check the ST Micro. web site) and reset the Miditech/Midiplus board by by touching the RST tap point and the ground (for example the USB plug shield). As the chip is in bootloader mode, you will see, or hear nothing...
