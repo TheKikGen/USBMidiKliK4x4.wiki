@@ -30,7 +30,7 @@ You need to modify the board to enable the internal bootloader of the STM32F103.
 - Check "Optimize", "Global Erase", and "Verify after download", then "Next". The download will start, and if everything is ok, you will have a message confirming that the the update was done correctly.
 - Unplug the Miditech/Midiplus board, and plug it again. The blue led will flash, meaning that the board is in DFU perpetual mode.  You are ready to download the USB MidiKliK 4x4 firmware firmware with the Arduino IDE.
 
-[![Alt text](https://www.youtube.com/upload_thumbnail?v=2jJrHM5HSxU&t=hqdefault&ts=1522712020052)](https://www.youtube.com/watch?v=2jJrHM5HSxU&feature=youtu.be)
+[![Miditech 4x4 i DFU mode](https://i.ytimg.com/vi/2jJrHM5HSxU/hqdefault.jpg)](https://www.youtube.com/watch?v=2jJrHM5HSxU&feature=youtu.be)
 
 
 
