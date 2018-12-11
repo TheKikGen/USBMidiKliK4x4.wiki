@@ -1,4 +1,4 @@
-## Downloading the STMDuino bootlader to the Miditech/Midiplus 4x4
+## Upload the STMDuino bootlader to the Miditech/Midiplus 4x4
 
 You need to modify the board to enable the internal bootloader of the STM32F103.  
 - Start by unscrewing the front plate , and remove the board from the case.
