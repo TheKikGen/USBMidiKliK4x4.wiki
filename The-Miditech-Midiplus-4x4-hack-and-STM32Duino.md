@@ -33,7 +33,7 @@ You need to modify the board to enable the internal bootloader of the STM32F103.
 
 **At this point, it is still time to stop. After that step, not return possible  !!!!!**
 
-<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/flashloader-stm1.jpg?raw=true"  />
+<img  src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/flashloader-stm1.jpg?raw=true"  />
 
 - Choose the serial port corresponding to your Serial to TTL interface in the list than click on "Next" in STMFlash
 - You will see a red warning indicating that the firmware is protected, and going further will erase it.  So, if you are really sure, click on "Remove protection".  The existing Miditech/Midiplus firmware will be entirely erased.
