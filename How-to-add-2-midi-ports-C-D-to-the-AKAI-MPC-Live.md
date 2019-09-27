@@ -1,8 +1,11 @@
-# A quick guide with MIDI-OX.
+## A quick guide with MIDI-OX.
 
 1. First, you must install MIDI-OX (or any other MIDI tool) on your computer (You will find this software here : http://www.midiox.com/ for Windows).
 
 2. Connect the board to an USB port, and launch MIDI-OX. You should see the USB Midi Klik 4x4 in the MIDI Devices.
+
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/sysexguide/sysexguide_midiox1.png?raw=true"  />
+
 
 3. To configure the board with SYSEX, you must choose the MIDI Output  "USB MIDIKlik 4x4"  being the first port as port 2-4 don't understand sysex (this is an optimization avoiding to  listen midi sysex on all of the 4 USB ports).
 
