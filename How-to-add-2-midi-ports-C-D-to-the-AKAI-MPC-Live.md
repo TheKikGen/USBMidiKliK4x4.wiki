@@ -28,6 +28,7 @@ So the corresponding sysex message will be :
 `4D 50 43 20 4C 69 76 65 20 43 6F 6E 74 72 6F 6C 6C 65 72`
 
 So the final assembled sysexe msg will be :
+
 `F0 77 77 78 0B 4D 50 43 20 4C 69 76 65 20 43 6F 6E 74 72 6F 6C 6C 65 72  F7`
 
 7. Copy/Paste both messages into the sysex Command Windows then send the full message to port 1 of your USBMidiKlik board.
