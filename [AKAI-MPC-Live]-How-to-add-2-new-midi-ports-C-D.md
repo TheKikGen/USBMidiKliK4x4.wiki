@@ -1,5 +1,7 @@
 ## A quick guide with MIDI-OX.
 
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/mpclive-hack/akai-mpc-live-usbmidiklik.jpg?raw=true"  />
+
 1. First, you must install MIDI-OX (or any other MIDI tool) on your computer (You will find this software here : http://www.midiox.com/ for Windows).
 
 2. Connect the board to an USB port, and launch MIDI-OX. You should see the USB Midi Klik 4x4 in the MIDI Devices.
