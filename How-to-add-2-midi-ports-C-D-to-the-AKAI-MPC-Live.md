@@ -10,9 +10,9 @@ _Note : Don't forget that even if you have 4 USB port, you have only 3 hardware 
 
 4. Open the Sysex View (Menu View->SysEx...)  : now we can start sending SYSEX.
 
-5. To change the USB Product ID & Vendor ID to let think the MPC Live it is an Akai interface, as Sysexmessage having the following format must be send to the USBMidiKlik board :
+5. Change the USB Product ID & Vendor ID to let think the MPC Live it is an Akai interface. Syssex message have the following format : 
 
-`F0 77 77 78 <func id = 0x0C> <n1n2n3n4 = Vendor Id nibbles> <n1n2n3n4 = Product Id nibbles> F7`
+`F0 77 77 78 <func = 0x0C> <n1n2n3n4 = Vendor Id nibbles> <n1n2n3n4 = Product Id nibbles> F7`
 
 USB Vendor ID / Product ID of the Live internal midi interface are  (hex values) => Vendor Id:  09E8, Product Id: 003B
 
@@ -20,7 +20,7 @@ So the corresponding sysex message will be :
 
 `F0 77 77 78 0C 00 09 0E 08 00 00 03 0B F7`
 
-6. In the same way, to change the Product String as it is checked by the standalone software of the MPC Live, the sysex message will be the following  :
+6. Change the Product String as it is checked by the standalone software of the MPC Live, the sysex message will be the following  :
 
 `F0 77 77 78 <func id = 0x0b> <USB Midi Product name > F7`
 
@@ -34,8 +34,8 @@ So the final assembled sysexe msg will be :
 
 8. Quit MIDI-OX, then unplug / replug the board into the USB port of your PC. Wait 2 sec.
 9. Open MIDI-OX again and you should see a "new" interface named "MPC Live Controller" in the MIDI Devices window.
-10. Unplug the board, and plug it into your MPC Live USB. Switch on or reboot the MPC Live (or open a new project). 
-=> You will be able to select port C and D on a midi track now. 
+10. Unplug the board, and plug it into your MPC Live USB. 
+11. Boot or reboot the MPC Live (or open a new project) : you will be able to select port C and D on a midi track now. 
 
 Full msg for easy copy paste :
 
