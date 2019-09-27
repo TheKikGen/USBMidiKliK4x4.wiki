@@ -6,12 +6,15 @@
 
 <img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/sysexguide/sysexguide_midiox1.png?raw=true"  />
 
-
 3. To configure the board with SYSEX, you must choose the MIDI Output  "USB MIDIKlik 4x4"  being the first port as port 2-4 don't understand sysex (this is an optimization avoiding to  listen midi sysex on all of the 4 USB ports).
 
 _Note : Don't forget that even if you have 4 USB port, you have only 3 hardware midi jacks !_
 
 4. Open the Sysex View (Menu View->SysEx...)  : now we can start sending SYSEX.
+
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/sysexguide/sysexguide_midiox2.png?raw=true"  />
+
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/sysexguide/sysexguide_midiox3.png?raw=true"  />
 
 5. Change the USB Product ID & Vendor ID to let think the MPC Live it is an Akai interface. Syssex message have the following format : 
 
@@ -35,6 +38,10 @@ So the final assembled sysexe msg will be :
 `F0 77 77 78 0B 4D 50 43 20 4C 69 76 65 20 43 6F 6E 74 72 6F 6C 6C 65 72  F7`
 
 7. Copy/Paste both messages into the sysex Command Windows then send the full message to port 1 of your USBMidiKlik board.
+
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/sysexguide/sysexguide_midiox4.png?raw=true"  />
+
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/sysexguide/sysexguide_midiox5.png?raw=true"  />
 
 8. Quit MIDI-OX, then unplug / replug the board into the USB port of your PC. Wait 2 sec.
 9. Open MIDI-OX again and you should see a "new" interface named "MPC Live Controller" in the MIDI Devices window.
