@@ -9,4 +9,4 @@ As a former AVR platform developper, I choose to use STM32DUINO to preserve a pa
 
 To hack the Miditech interface, I had to remove some resistors on the motherboard because they were disabling the low level bootloader thought the UART1. After an upload of a STM32DUINO generic bootloader, I was able to compile and load from the USB a "blink" hello world sketch with the Arduino standard IDE.
 
-Read about the detailed hack here [Contribution guidelines for this project](docs/CONTRIBUTING.md)
+Read about the detailed hack here [Contribution guidelines for this project](The-Miditech-Midiplus-4x4-hack-and-STM32Duino)
