@@ -4,6 +4,8 @@
 After my hack to add 4 MIDI OUT on the MPC Live, I went a little further.
 I plugged a TTL USB serial interface into the main CPU board after opening the case (with a few cold sweats!!!).
 
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/mpclive-hack/akai-mpc-live-TTLserial.png?raw=true"  />
+
 Once the connection is made, you can follow the entire Boot process of the MPC Live, until you get a login prompt. 
 
 The "root" user without a password allows you to access the system, and for example to launch some ALSA commands (the Linux audio system).
@@ -49,7 +51,11 @@ IO  hw:2,0,3  MPC Live Controller MIDI 4
 
 ```
 
-We can see above that I have connected a Behringer "cheap" usb audio interface that is well detected by the OS but not visible in the MPC software.  I was also able to decode all the MIDI messages of the controller in "internal" mode by snorting the messages with amidi.
+We can see above that I have connected a Behringer "cheap" usb audio interface that is well detected by the OS but not visible in the MPC software.  
 
+
+I was also able to decode all the MIDI messages of the controller in "internal" mode by snorting the messages with amidi.
+
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/mpclive-hack/akai-mpc-live-padsysex.png?raw=true"  />
 
 This opens up some interesting perspectives!
