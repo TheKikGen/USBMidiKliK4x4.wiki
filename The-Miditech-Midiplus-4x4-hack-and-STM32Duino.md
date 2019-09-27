@@ -9,26 +9,31 @@ To hack the Miditech interface, I had to remove some resistors on the motherboar
 You need to modify the board to enable the internal bootloader of the STM32F103.  
 - Start by unscrewing the front plate , and remove the board from the case.
 
-![](https://4.bp.blogspot.com/-D3VeugwIMbw/WsJSw_8fHqI/AAAAAAAAAPk/yC9BJ_MansEJhw-oaxW03oNogW7kZs_zQCLcBGAs/s1600/midi4x4-mod-motherboard.jpg)
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech4-board1.jpg?raw=true"  />
 
 - Remove the R28 resistor because it's disabling the bootloader standard mode and connect a 10K resistor between the boot1 pin and the ground as shown.
 
-![](https://3.bp.blogspot.com/-zbZI3iEv9Ws/WsJTkddwVNI/AAAAAAAAAP0/ui5PY7PdTVcpuvLS62S10JVfugAwz6NxACLcBGAs/s1600/midi4x4-mod-motherboard-R28.jpg)
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech4-board2.jpg?raw=true"  />
 
 - Solder a wire to the Boot0 pin, and another to the VCC 3,3V pin.  Connect the wires together. This can be removed after the STMDuino bootloader download
 
-![](https://1.bp.blogspot.com/-_HvsfT7-cGY/WsJTAQuboPI/AAAAAAAAAPo/GQ31qRw4aAQFegQFnItUPSiAW9bqBO1CwCLcBGAs/s1600/midi4x4-mod-motherboard-boot0.jpg)
-![](https://1.bp.blogspot.com/-mGHWGv4Vu3E/WsLGrVpr6NI/AAAAAAAAAQQ/p7v1drTrzXkuh9kqi4jwRSyoZUoOuPyrwCLcBGAs/s640/Boot0Mod_wires.jpg)
+
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech4-board3.jpg?raw=true"  />
+
+
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech4-board4.jpg?raw=true"  />
+
 - Plug your TTL to Serial USB  stick
 - Plug the Miditech/Midipplus board into the USB
 - Launch STM Flash loader demonstrator (if you don't have it , check the ST Micro. web site) and reset the Miditech/Midiplus board by by touching the RST tap point and the ground (for example the USB plug shield). As the chip is in bootloader mode, you will see, or hear nothing...
  - Connect TTL RX 1/TTL TX1  from the Miditech/Midiplus board to the TTL RX/ TTL TX of your serial USB converter. You can solder 2 wires to the pads clearly labelled on the board it self, or just hold the wires with the left hand and do the rest with the right one !
 
-![](https://4.bp.blogspot.com/-S5z6gNUiPXI/WsJXgM79kNI/AAAAAAAAAQA/EnFSIlqGio8B5EYov3wk-oQGlsS8J2WcQCLcBGAs/s640/midi4x4-mod-motherboard-RX1-TX1.jpg)
+
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech4-board5.jpg?raw=true"  />
 
 **At this point, it is still time to stop. After that step, not return possible  !!!!!**
 
-![](https://2.bp.blogspot.com/-ekhkA25upjY/WsJKxDCeFUI/AAAAAAAAAOs/FkcqwjEljZ0vboR_goHbhZauEuk5ugwtACLcBGAs/s1600/STMFlash_screenshots.jpg)
+<img  src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/flashloader-stm1.jpg?raw=true"  />
 
 - Choose the serial port corresponding to your Serial to TTL interface in the list than click on "Next" in STMFlash
 - You will see a red warning indicating that the firmware is protected, and going further will erase it.  So, if you are really sure, click on "Remove protection".  The existing Miditech/Midiplus firmware will be entirely erased.
