@@ -3,11 +3,11 @@
 <img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/BUS-MODE-I2C/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true"  />
 
 Since several weeks, I'm working on a deep evolution of USBMidiKlik for the STM32F103 platform.
-It consist in connecting 5 boards, each hosting a Bluepill , to aggregate them to a one virtual 15x15 ports interface.
+It consists in connecting 5 boards, each hosting a Bluepill , to aggregate them to a one virtual 15x15 ports interface.
 
-To do that, I use a quite simple bus : the I2C. One advantage of it, is that it works with only 2 wires (1 for the clock, 1 for the data), and stays reliable on short distance.
+To do that, I use the I2C bus. One advantage of it, is that it works with only 2 wires (1 for the clock, 1 for the data), and stays reliable on short distance.
 
-Some points about the design :
+Some specs :
 
 * The master is the only one connected to USB.
 * All slave boards are connected to the I2C bus, no USB and manage serial midi only (jacks in / out )
