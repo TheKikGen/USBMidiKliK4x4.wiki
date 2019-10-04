@@ -1,6 +1,6 @@
 
 ***
-< border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/BUS-MODE-I2C/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true"  />
+<img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/BUS-MODE-I2C/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true"  />
 
 Since several weeks, I'm working on a deep evolution of USBMidiKlik for the STM32F103 platform.
 It consist in connecting 5 boards, each hosting a Bluepill , to aggregate them to a one virtual 15x15 ports interface.
