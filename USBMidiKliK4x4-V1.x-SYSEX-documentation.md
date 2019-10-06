@@ -203,13 +203,7 @@ Default routing is :
 
 The new routing is saved in the flash memory, and is activated  immediatly after the update. So it persists after power off.
 
-## Bluepill and USBMidiKlik 3x3
-
-I have realized a proto board, let's say a Bluepill "MIDI shield", to easily transform that cheap uC board to a powerfull 3 IN / 3 OUT USB MIDI interface, based on the exactly same firmware as USB MidiKlik 4x4.  Contact me for more details.
-
-<img border="0" src="https://2.bp.blogspot.com/-wo1H27RQYiU/XDzO9VG3vdI/AAAAAAAAAWA/KehLjyXhLTg_nmjjmEkO7LZtY5H83Rr-ACLcBGAs/s1600/20190113_221557.jpg"  />
-
-## MPC LIVE midi port C & D enabling
+## EXAMPLE : FAKE AKAI MPC LIVE midi enabling port C & D
 
 Here is the SYSEX to emulate an Akai internal USB midi interface and get MPC Live port C+D accessible in standalone mode.
 
