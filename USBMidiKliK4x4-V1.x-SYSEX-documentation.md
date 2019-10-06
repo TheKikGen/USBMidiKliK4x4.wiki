@@ -34,48 +34,7 @@ The following menu should appear after connecting to the right serial USB port ,
 	5.USB Vendor ID & Product ID                                                    
 	6.USB product string                                                            
 
-	=>s                                                                             
-	-===========================================-                                  
-			CURRENT SETTINGS                                                
-	---------------------------------------------                                   
-	Magic number   : MDK7-1.181218.1605                                             
-	Next BootMode  : 2                                                              
-	Vendor Id      : 2912                                                           
-	Product Id     : 1970                                                           
-	Product string : USB MIDIKliK 4x4                                               
-	Sysex header   : F0 77 77 78                                                    
-
-	-===========================================-                                   
-	|                MIDI ROUTING               |                                   
-	|-------------------------------------------|                                   
-	| Cable| Msg Filter   | Cable IN | Jack OUT |                                   
-	| OUT# | Ch Sc Rt Sx  | 1 2 3 4  | 1 2 3 4  |                                   
-	|------+--------------+----------+----------|                                   
-	|  1-> |  X  X  X  X  | . . . .  | X . . .  |                                   
-	|  2-> |  X  X  X  X  | . . . .  | . X . .  |                                   
-	|  3-> |  X  X  X  X  | . . . .  | . . X .  |                                   
-	|  4-> |  X  X  X  X  | . . . .  | . . . X  |                                   
-	|-------------------------------------------|                                   
-	| Jack | Msg Filter   | Cable IN | Jack OUT |                                   
-	| IN # | Ch Sc Rt Sx  | 1 2 3 4  | 1 2 3 4  |                                   
-	|------+--------------+----------+----------|                                   
-	|  1-> |  X  X  X  X  | X . . .  | . . . .  |                                   
-	|  2-> |  X  X  X  X  | . X . .  | . . . .  |                                   
-	|  3-> |  X  X  X  X  | . . X .  | . . . .  |                                   
-	|  4-> |  X  X  X  X  | . . . X  | . . . .  |                                   
-	|-------------------------------------------|                                   
-	|      Intelligent Thru mode (inactive)     |                                   
-	|-------------------------------------------|                                   
-	| Jack | Msg Filter   |          | Jack OUT |                                   
-	| IN # | Ch Sc Rt Sx  | (No USB) | 1 2 3 4  |                                   
-	|------+--------------+----------+----------|                                   
-	|  .-> |  X  X  X  X  |          | X . . .  |                                   
-	|  .-> |  X  X  X  X  |          | X X . .  |                                   
-	|  .-> |  X  X  X  X  |          | X X X .  |                                   
-	|  .-> |  X  X  X  X  |          | X X X X  |                                   
-	-===========================================-                                   
-	  Intelligent Midi Thru USB timeout : 30s                                       
-	-===========================================-  
+	=>
 
 ## Change the device ProductStringName
 
