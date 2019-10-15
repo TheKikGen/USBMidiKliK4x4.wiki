@@ -7,7 +7,7 @@ It consists in connecting 5 boards, each hosting a Bluepill , to aggregate them 
 
 To do that, I use the I2C bus. One advantage of it, is that it works with only 2 wires (1 for the clock, 1 for the data), and stays reliable on short distance.
 
-Some specs :
+Some bus mode characteristics :
 
 * The master is the only one connected to USB.
 * All slave boards are connected to the I2C bus, no USB and manage serial midi only (jacks in / out )
