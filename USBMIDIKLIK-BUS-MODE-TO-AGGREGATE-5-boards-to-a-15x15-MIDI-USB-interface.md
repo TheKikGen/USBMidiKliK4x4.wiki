@@ -1,5 +1,3 @@
-
-***
 <img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true"  />
 
 Since several weeks, I'm working on a deep evolution of USBMidiKlik for the STM32F103 platform.
