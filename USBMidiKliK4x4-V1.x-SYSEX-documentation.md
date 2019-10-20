@@ -1,7 +1,3 @@
-
-***
-
-
 The system exclusive messages format is the following :
 
 	F0 77 77 78 <sysex function id > <data> F7
