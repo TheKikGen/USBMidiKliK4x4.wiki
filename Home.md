@@ -5,3 +5,11 @@ Needing more midi jacks, I bought a second Miditech interface, but I discovered 
 
 Read about the detailed hack here [The-Miditech-Midiplus-4x4-hack-and-STM32Duino](The-Miditech-Midiplus-4x4-hack-and-STM32Duino)
 
+[Sysex for firmware V1.x (deprecated)](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMidiKliK4x4-V1.x-SYSEX-documentation)
+
+[Sysex for firmware V2.0](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMidiKliK4x4-V2-SYSEX-documentation)
+
+[About the bus mode](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE-TO-AGGREGATE-5-boards-to-a-15x15-MIDI-USB-interface)
+
+
+
