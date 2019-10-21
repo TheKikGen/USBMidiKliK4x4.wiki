@@ -108,4 +108,39 @@ MIDI IN JACK INTELLITHRU ROUTING  (16 port(s) found)
 IntelliThru mode is active.
 USB sleeping detection time :30s
 ```
+You can then define routing rules for USB cables, Jack or Intellithru mode as usual.
+```
+=>4
+-- Set USB Cable OUT routing --
+Enter Cable OUT # (01-16 / 00 to exit) :01
 
+Set filter Midi messages for cable out #01 :
+Channel Voice    (yn) ? y
+System Common    (yn) ? y
+Realtime         (yn) ? y
+System Exclusive (yn) ? y
+
+Route Cable OUT#01 to Cable IN#01  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#02  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#03  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#04  (x to exit) (ynx) ? y
+Route Cable OUT#01 to Cable IN#05  (x to exit) (ynx) ? y
+Route Cable OUT#01 to Cable IN#06  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#07  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#08  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#09  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#10  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#11  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#12  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#13  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#14  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#15  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Cable IN#16  (x to exit) (ynx) ? n
+
+Route Cable OUT#01 to Jack OUT#01  (x to exit) (ynx) ? n
+Route Cable OUT#01 to Jack OUT#02  (x to exit) (ynx) ? y
+Route Cable OUT#01 to Jack OUT#03  (x to exit) (ynx) ? y
+Route Cable OUT#01 to Jack OUT#04  (x to exit) (ynx) ? y
+Route Cable OUT#01 to Jack OUT#05  (x to exit) (ynx) ? x
+```
+Save settings with the "s" option and reboot with the "x" option.
