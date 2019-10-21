@@ -1,6 +1,6 @@
 <img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true"  />
 
-Since several weeks, I'm working on a deep evolution of USBMidiKlik for the STM32F103 platform.
+THE V2 brings a deep evolution of USBMidiKlik for the STM32F103 platform.
 It consists in connecting 5 boards, each hosting a Bluepill , to aggregate them to a one virtual 15x15 ports interface.
 
 To do that, I use the I2C bus. One advantage of it, is that it works with only 2 wires (1 for the clock, 1 for the data), and stays reliable on short distance.
