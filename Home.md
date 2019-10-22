@@ -1,3 +1,11 @@
+```
+        __ __| |           |  /_) |     ___|             |           |
+           |   __ \   _ \  ' /  | |  / |      _ \ __ \   |      _` | __ \   __|
+           |   | | |  __/  . \  |   <  |   |  __/ |   |  |     (   | |   |\__ \
+          _|  _| |_|\___| _|\_\_|_|\_\\____|\___|_|  _| _____|\__,_|_.__/ ____/
+```
+# USBMidiKlik4x4
+
 <img height="200"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech-midifacebox1.jpg?raw=true"  />
 
 The story of this project starts with a hack of the MIDIPLUS/MIDITECH 4x4 USB to MIDI interface.
