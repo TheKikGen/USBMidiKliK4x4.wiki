@@ -144,3 +144,45 @@ Route Cable OUT#01 to Jack OUT#04  (x to exit) (ynx) ? y
 Route Cable OUT#01 to Jack OUT#05  (x to exit) (ynx) ? x
 ```
 Save settings with the "s" option and reboot with the "x" option.
+
+## How to connect boards when you have no connectors
+
+The Bus mode is operated via I2C bus.
+I2C pins are 
+* PB7 for SDA1
+* PB6 for SCL1
+
+You must pull up the SCA1 and SCL1 lines with 2x10K resistors connected to +5V. So the schematic for 3 boards is:
+
+```
+Board 1                                    
++5V        o---------+-----+
+                     |     |
+                   [10K] [10K]
+                     |     |
+(PB6) SCL1 o---------o-----|---o-----------o (PB6) SCL1
+                           |   |                           Board 2
+(PB7) SDA1 o---------------o---|--o---------o (PB7) SDA1
+                               |  |
+                               +--|---------o (PB6) SCL1
+                                  |                        Board 3
+                                  +---------o (PB7) SDA1
+
+
+
+```
+For more boards, it is the same logic. Simply connect SCL1/SDA1 of each board to SCL1/SDA1 bus lines.  You do not need more pullup resistors.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
