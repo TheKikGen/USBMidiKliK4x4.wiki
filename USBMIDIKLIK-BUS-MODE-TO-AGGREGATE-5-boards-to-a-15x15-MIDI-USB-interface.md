@@ -160,22 +160,19 @@ You must pull up the SCA1 and SCL1 lines with 2x10K resistors connected to +5V. 
 USB
 oo
 ||
-Board 1 - master Id 4 (the only one connected to USB)
-GND        o--------------------------+                                   
-+5V        o---------+-----+--------+ |         
-                     |     |        | |
-                   [10K] [10K]      | +--+--o GND                
-                     |     |        +----|--o +5V           Board 2 Id 5 Slave
-(PB6) SCL1 o---------o-----|---o----|----|--o (PB6) SCL1 
-(PB7) SDA1 o---------------o---|--o-|----|--o (PB7) SDA1    
-                               |  | |    | 
-                               |  | |    +--o GND 
-                               |  | +-------o 5V            Board 3 Id 6 Slave
-                               +--|---------o (PB6) SCL1
-                                  +---------o (PB7) SDA1
-
-
-
+||  
+||         GND        o--------------------------+                                   
+||         +5V        o---------+-----+--------+ |         
+++--o Board 1                  |     |        | |
+      Id 4  Master           [10K] [10K]      | +--+--o GND                
+                               |     |        +----|--o +5V           Board 2 Id 5 Slave
+          (PB6) SCL1 o---------o-----|---o----|----|--o (PB6) SCL1 
+          (PB7) SDA1 o---------------o---|--o-|----|--o (PB7) SDA1    
+                                         |  | |    | 
+                                         |  | |    +--o GND 
+                                         |  | +-------o 5V            Board 3 Id 6 Slave
+                                         +--|---------o (PB6) SCL1
+                                            +---------o (PB7) SDA1
 ```
 For more boards, it is the same logic. Simply connect SCL1/SDA1 of each board to SCL1/SDA1 bus lines.  You do not need more pullup resistors.
 
