@@ -157,17 +157,21 @@ I2C pins are
 You must pull up the SCA1 and SCL1 lines with 2x10K resistors connected to +5V. So the schematic for 3 boards is:
 
 ```
-Board 1                                    
-+5V        o---------+-----+
-                     |     |
-                   [10K] [10K]
-                     |     |
-(PB6) SCL1 o---------o-----|---o-----------o (PB6) SCL1
-                           |   |                           Board 2
-(PB7) SDA1 o---------------o---|--o---------o (PB7) SDA1
-                               |  |
+USB
+oo
+||
+Board 1 - master Id 4 (the only one connected to USB)
+GND        o--------------------------+                                   
++5V        o---------+-----+--------+ |         
+                     |     |        | |
+                   [10K] [10K]      | +--+--o GND                
+                     |     |        +----|--o +5V           Board 2 Id 5 Slave
+(PB6) SCL1 o---------o-----|---o----|----|--o (PB6) SCL1 
+(PB7) SDA1 o---------------o---|--o-|----|--o (PB7) SDA1    
+                               |  | |    | 
+                               |  | |    +--o GND 
+                               |  | +-------o 5V            Board 3 Id 6 Slave
                                +--|---------o (PB6) SCL1
-                                  |                        Board 3
                                   +---------o (PB7) SDA1
 
 
