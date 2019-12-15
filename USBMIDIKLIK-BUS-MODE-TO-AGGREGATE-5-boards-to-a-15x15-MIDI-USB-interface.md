@@ -153,30 +153,12 @@ The Bus mode is operated via I2C bus.
 I2C pins are 
 * PB7 for SDA1
 * PB6 for SCL1
-<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bluepill-i2c.JPG?raw=true"  />
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bluepill-i2c.JPG?raw=true"  />
 
 You must pull up the SCA1 and SCL1 lines with 2x10K resistors connected to +5V. So the schematic for 3 boards is:
 
-<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bus-connect.jpg?raw=true"  />
+<img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bus-connect.jpg?raw=true"  />
 
-```
-USB
-oo
-||
-||  
-||         GND       o--------------------------+                                   
-||         +5V       o---------+-----+--------+ |         
-++--o Board 1                  |     |        | |
-      Id 4  Master           [10K] [10K]      | +--+--o GND                
-                               |     |        +----|--o +5V           Board 2 Id 5 Slave
-          (PB6) SCL1 o---------o-----|---o----|----|--o (PB6) SCL1 
-          (PB7) SDA1 o---------------o---|--o-|----|--o (PB7) SDA1    
-                                         |  | |    | 
-                                         |  | |    +--o GND 
-                                         |  | +-------o 5V            Board 3 Id 6 Slave
-                                         +--|---------o (PB6) SCL1
-                                            +---------o (PB7) SDA1
-```
 For more boards, it is the same logic. Simply connect SCL1/SDA1 of each board to SCL1/SDA1 bus lines.  You do not need more pullup resistors.
 
 
