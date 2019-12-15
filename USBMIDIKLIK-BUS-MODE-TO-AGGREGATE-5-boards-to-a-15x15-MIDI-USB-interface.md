@@ -145,6 +145,8 @@ Route Cable OUT#01 to Jack OUT#05  (x to exit) (ynx) ? x
 ```
 Save settings with the "s" option and reboot with the "x" option.
 
+Configure slaves Ids from 5 to 8 and activate the bus mode in the same way.  You don't need to change the routing rules, as the master rules will be copied to all slaves at the boot time.
+
 ## How to connect boards when you have no connectors
 
 The Bus mode is operated via I2C bus.
