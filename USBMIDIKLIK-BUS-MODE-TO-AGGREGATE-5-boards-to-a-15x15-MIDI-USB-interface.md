@@ -153,8 +153,11 @@ The Bus mode is operated via I2C bus.
 I2C pins are 
 * PB7 for SDA1
 * PB6 for SCL1
-<img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true"  />
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bluepill-i2c.JPG?raw=true"  />
+
 You must pull up the SCA1 and SCL1 lines with 2x10K resistors connected to +5V. So the schematic for 3 boards is:
+
+<img height="550"  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bus-connect.jpg?raw=true"  />
 
 ```
 USB
