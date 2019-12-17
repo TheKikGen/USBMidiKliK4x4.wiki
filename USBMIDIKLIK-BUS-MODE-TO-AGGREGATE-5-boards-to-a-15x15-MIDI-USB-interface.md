@@ -5,6 +5,8 @@ It consists in connecting 5 boards, each hosting a Bluepill , to aggregate them 
 
 From the computer, it is seen as a true 16x16 i/o ports, able to address 15x15 midi i/o jacks.  It is possible to route any of the inputs ports to any of the outputs ports, and the configuration menu allows an easy and rapid setup.
 
+<img width="800" border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg?raw=true"  />
+
 ## Some characteristics of the bus mode :
 
 * The master is the only one connected to USB.
