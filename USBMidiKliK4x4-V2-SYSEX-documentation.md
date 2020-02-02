@@ -19,8 +19,10 @@ This command will dump all the configuration in a sysex form, allowing the user 
 will reply with the universal SYSEX identity answer :
 
     0xF0,
-    0x7E,0x7F,0x06,0x02, SYSEX_MANUFACTURER_ID,
-    SYSEX_PRODUCT_FAMILY,SYSEX_MODEL_NUMBER,
+    0x7E,0x7F,0x06,0x02, 
+    SYSEX_MANUFACTURER_ID,
+    SYSEX_PRODUCT_FAMILY,
+    SYSEX_MODEL_NUMBER,
     VERSION_MAJOR,VERSION_MINOR,
     0x00,0X00,
     0xF7
