@@ -1,8 +1,10 @@
-[Midisolutions](http://www.midisolutions.com) midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive.
+[Midisolutions](http://www.midisolutions.com) midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive.  
 
-<img width="250" border="0" src="http://www.midisolutions.com/mvqth.jpg"  />
+<img width="250"  border="50" src="http://www.midisolutions.com/mvqth.jpg"  />
 
 By using the USBMidiKlik4x4 routing engine and a Bluepill board, it is possible to simulate a "Quadra Thru" behaviour, a well known model, which has one IN and 4 OUT.  As the Bluebill has 3 IN/OUT ports, we'll get more a "TriThru" 1 IN , 3 OUT than a quadra in that configuration example.
+
+<img width="200" border="50" src="https://2.bp.blogspot.com/-wo1H27RQYiU/XDzO9VG3vdI/AAAAAAAAAWA/KehLjyXhLTg_nmjjmEkO7LZtY5H83Rr-ACLcBGAs/s1600/20190113_221557.jpg"  />  
 
 ## Step by Step guide
 
@@ -10,8 +12,7 @@ By using the USBMidiKlik4x4 routing engine and a Bluepill board, it is possible 
 2. Open your preferred midi software (e.g. MidiOx), and open the midi out port #1
 3. Switch the board in configuration mode by sending the sysex  "F0 77 77 78 08 F7"
 The board will disconnect and connect again in serial mode. You should see the led blinking very quickly.
-4. Open a Terminal emulation (e.g. Teraterm or Screen), and open the USB serial port (check devices manager) corresponding to the USBMidiKlik board at 115200 bauds.  The following menu should appear after striking ENTER : 
-
+4. Open a Terminal emulation (e.g. Teraterm or Screen), and open the USB serial port (check devices manager) corresponding to the USBMidiKlik board at 115200 bauds.  The following menu should appear after striking ENTER :   
 ````
 USBMIDIKLIK 4x4 - BLUEPILL STMF103C8x - V2.0
 (c) TheKikGen Labs
@@ -29,7 +30,7 @@ https://github.com/TheKikGen/USBMidiKliK4x4
 [9] Set device Id                [x] Exit
 =>
 ````
-5. Reset the board to the factory settings by choosing the "f" option, and confirm 2 times with "y"
+5. Reset the board to the factory settings by choosing the "f" option, and confirm 2 times with "y"  
 ````
 =>f
 
@@ -39,7 +40,8 @@ Factory settings restored.
 
 =>
 ````
-6. We'll configure the MIDI JACK IN1 to route all events to MIDI OUT JACK 1,2,3, by choosing the option "5", and entering the port number "01"
+6. We'll configure the MIDI JACK IN1 to route all events to MIDI OUT JACK 1,2,3, by choosing the option "5", and entering  
+ the port number "01"
 ````
 =>5
 
@@ -95,10 +97,9 @@ Save settings (yn) ? y
 ```` 
 11. Reboot the board with the "x" option.
 
-Done ! You just configured a "TriThru" !! 
-Connect a midi keyboard to the midi in jack 1, and synths or sound modules to midi out jack 1,2,3...
-
-If you want to use the board in a pure midi standalone mode, with a power supply instead of connected the USB plug to a USB HOST, you can use the option "[6] IntelliThru routing" to configure routing in the same way as shown below. Don't forget to save with "s" option before exiting with "x".
+Done ! You just configured a "TriThru" !!   
+Connect a midi keyboard to the midi in jack 1, and synths or sound modules to midi out jack 1,2,3...and have fun !    
+If you want to use the board in a pure midi standalone mode, with a power supply instead of connecting the USB plug to a USB HOST, you can use the option "[6] IntelliThru routing" to configure routing in the same way as shown below. Don't forget to save with "s" option before exiting with "x".
 ```` 
 -- Set Jack IN IntelliThru  routing --
 Enter Jack IN # (01-03 / 00 to exit) :01
