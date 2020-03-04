@@ -44,7 +44,7 @@ Factory settings restored.
 -- Set Jack IN routing --
 Enter Jack IN # (01-03 / 00 to exit) :01
 ````
-6. Set filter to all message type by answering "y" 4 times, to Channel Voice, System Common, RealTime, System Exclusive
+7. Set filter to all message type by answering "y" 4 times, to Channel Voice, System Common, RealTime, System Exclusive
 ````
 Set filter Midi messages for MIDI in jack #01 :
 Channel Voice    (yn) ? y
@@ -52,7 +52,7 @@ System Common    (yn) ? y
 Realtime         (yn) ? y
 System Exclusive (yn) ? y
 ````
-7. Ignore cable routing by entering "x" and route midi IN1 events to jack midi outs 1,2,3 by answering "y" 3 times, then you should be back to the main menu.
+8. Ignore cable routing by entering "x" and route midi IN1 events to jack midi outs 1,2,3 by answering "y" 3 times, then you should be back to the main menu.
 ````
 Route Jack IN#01 to Cable IN#01  (x to exit) (ynx) ? x
 
@@ -60,7 +60,7 @@ Route Jack IN#01 to Jack OUT#01  (x to exit) (ynx) ? y
 Route Jack IN#01 to Jack OUT#02  (x to exit) (ynx) ? y
 Route Jack IN#01 to Jack OUT#03  (x to exit) (ynx) ? y
 ```` 
-8. Check the routing table with the option "1".  In the "MIDI IN JACK ROUTING" section, you should see that the Jack 1 is mapped with Jack OUT 1, 2, 3
+9. Check the routing table with the option "1".  In the "MIDI IN JACK ROUTING" section, you should see that the Jack 1 is mapped with Jack OUT 1, 2, 3
 ```` 
 MIDI IN JACK ROUTING  (3 port(s) found)
 
@@ -70,7 +70,7 @@ MIDI IN JACK ROUTING  (3 port(s) found)
 |2 |  X  X  X  X  | .X.............. | ...              |
 |3 |  X  X  X  X  | ..X............. | ...              |
 ```` 
-9. Save the configuration with the "s" option. The global settings are displayed. confirm with "y"
+10. Save the configuration with the "s" option. The global settings are displayed. confirm with "y"
 ```` 
 GLOBAL SETTINGS
 
@@ -91,7 +91,7 @@ USB Product string  : USB MIDIKliK 4x4
 
 Save settings (yn) ? y
 ```` 
-10. Reboot the board with the "x" option.
+11. Reboot the board with the "x" option.
 
 Done ! You just configured a "TriThru" !! 
 Connect a midi keyboard the the midi in jack 1, and synths or sound modules to midi out jack 1,2,3
