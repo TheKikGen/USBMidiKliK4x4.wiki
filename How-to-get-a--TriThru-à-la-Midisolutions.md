@@ -1,5 +1,7 @@
 Midisolutions midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive.
 
+<img width="250" border="0" src="http://www.midisolutions.com/mvqth.jpg"  />
+
 By using the USBMidiKlik4x4 routing engine and a Bluepill board, it possible to simulate a "Quadra Thru" behaviour, a well known model, which has one IN and 4 OUT.  As the Bluebill has 3 IN/OUT ports, we'll get more a "TriThru" 1 IN , 3 OUT than a quadra in that configuration example.
 
 ## Step by Step guide
