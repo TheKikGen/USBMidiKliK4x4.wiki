@@ -7,7 +7,7 @@ By using the USBMidiKlik4x4 routing engine and a Bluepill board, it possible to 
 1. Connect the board to the USB plug of your computer
 2. Open your preferred midi software (e.g. MidiOx), and open the midi out port #1
 3. Switch the board in configuration mode by sending the sysex  "F0 77 77 78 08 F7"
-The board will disconnect and connect again in serial mode. You should see the led blink very quickly.
+The board will disconnect and connect again in serial mode. You should see the led blinking very quickly.
 4. Open a Terminal emulation (e.g. Teraterm or Screen), and open the USB serial port (check devices manager) corresponding to the USBMidiKlik board at 115200 bauds.  The following menu should appear after striking ENTER : 
 
 ````
@@ -37,7 +37,7 @@ Factory settings restored.
 
 =>
 ````
-6. We'll use the standalone mode to configure the MIDI JACK IN1 to route all events to MIDI OUT JACK 1,2,3, by choosing the option "5", and entering the port number "01"
+6. We'll configure the MIDI JACK IN1 to route all events to MIDI OUT JACK 1,2,3, by choosing the option "5", and entering the port number "01"
 ````
 =>5
 
@@ -94,7 +94,7 @@ Save settings (yn) ? y
 11. Reboot the board with the "x" option.
 
 Done ! You just configured a "TriThru" !! 
-Connect a midi keyboard the the midi in jack 1, and synths or sound modules to midi out jack 1,2,3
+Connect a midi keyboard to the midi in jack 1, and synths or sound modules to midi out jack 1,2,3...
 
 If you want to use the board in a pure midi standalone mode, with a power supply instead of connected the USB plug to a USB HOST, you can use the option "[6] IntelliThru routing" to configure routing in the same way as shown below. Don't forget to save with "s" option before exiting with "x".
 ```` 
