@@ -1,4 +1,4 @@
-Midisolutions midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive.
+[Midisolutions](http://www.midisolutions.com) midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive.
 
 <img width="250" border="0" src="http://www.midisolutions.com/mvqth.jpg"  />
 
