@@ -117,5 +117,8 @@ Route Jack IN#01 to Jack OUT#01  (x to exit) (ynx) ? y
 Route Jack IN#01 to Jack OUT#02  (x to exit) (ynx) ? y
 Route Jack IN#01 to Jack OUT#03  (x to exit) (ynx) ? y
 ```` 
-
+or directly from your preferred midi software, with a SYSEX command :
+```` 
+F0 77 77 78 0E 03 00 0F 00 01 02 F7
+```` 
 
