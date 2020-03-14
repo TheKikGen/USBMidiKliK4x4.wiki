@@ -5,6 +5,8 @@ It consists in connecting 5 boards, each hosting a Bluepill , to aggregate them 
 
 From the computer, it is seen as a true 16x16 i/o ports, able to address 15x15 midi i/o jacks.  It is possible to route any of the inputs ports to any of the outputs ports, and the configuration menu allows an easy and rapid setup.
 
+<img width="800" border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg?raw=true"  />
+
 ## Some characteristics of the bus mode :
 
 * The master is the only one connected to USB.
@@ -153,27 +155,12 @@ The Bus mode is operated via I2C bus.
 I2C pins are 
 * PB7 for SDA1
 * PB6 for SCL1
+<img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bluepill-i2c.JPG?raw=true"  />
 
 You must pull up the SCA1 and SCL1 lines with 2x10K resistors connected to +5V. So the schematic for 3 boards is:
 
-```
-USB
-oo
-||
-||  
-||         GND       o--------------------------+                                   
-||         +5V       o---------+-----+--------+ |         
-++--o Board 1                  |     |        | |
-      Id 4  Master           [10K] [10K]      | +--+--o GND                
-                               |     |        +----|--o +5V           Board 2 Id 5 Slave
-          (PB6) SCL1 o---------o-----|---o----|----|--o (PB6) SCL1 
-          (PB7) SDA1 o---------------o---|--o-|----|--o (PB7) SDA1    
-                                         |  | |    | 
-                                         |  | |    +--o GND 
-                                         |  | +-------o 5V            Board 3 Id 6 Slave
-                                         +--|---------o (PB6) SCL1
-                                            +---------o (PB7) SDA1
-```
+<img  border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/busmode/bus-connect.jpg?raw=true"  />
+
 For more boards, it is the same logic. Simply connect SCL1/SDA1 of each board to SCL1/SDA1 bus lines.  You do not need more pullup resistors.
 
 
