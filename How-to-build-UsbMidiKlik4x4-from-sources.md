@@ -43,11 +43,12 @@ $
 As no make script is generated with Arduino projects, you must open the Arduino IDE, usually by double-clicking on the UsbMidiKliK4x4.ino file to build the firmware.  
 
 In the "tool" menu, choose :  
-. "Generic STM32F103C series" as board type
-. "Fastest -O3" as optimize option
-. "STM32F103C8 (20k RAM.64k Flash)" as variant
-. "72 Mhz" as CPU speed
-. "STM32duino bootloader" as upload method.
+. "Generic STM32F103C series" as board type  
+. "Fastest -O3" as optimize option  
+. "STM32F103C8 (20k RAM.64k Flash)" as variant  
+. "72 Mhz" as CPU speed  
+. "STM32duino bootloader" as upload method  
+  
 
  
 
