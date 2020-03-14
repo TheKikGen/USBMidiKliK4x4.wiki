@@ -13,6 +13,8 @@ Needing more midi jacks, I bought a second Miditech interface, but I discovered 
 
 Read about the detailed hack here [The-Miditech-Midiplus-4x4-hack-and-STM32Duino](The-Miditech-Midiplus-4x4-hack-and-STM32Duino)
 
+[Build USBMidiKlik4x4 from the Github sources repository]https://github.com/TheKikGen/USBMidiKliK4x4/wiki/Build-UsbMidiKlik4x4-from-sources
+
 [How to get a TriThru a la Midisolutions](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/How-to-get-a--TriThru-%C3%A0-la-Midisolutions)
 
 [Sysex for firmware V1.x (deprecated)](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMidiKliK4x4-V1.x-SYSEX-documentation-(deprecated))
