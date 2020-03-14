@@ -1,7 +1,7 @@
 I assume that you have an Arduino environment ready to use with STM32DUINO, and a Bluepill card on which you have downloaded the stm32duino bootloader.  If not, please refer to the Roger Clarke wiki pages here :  https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki.
 
 You will also need GIT which you can find at https://gitforwindows.org/ for Windows 10.  
-For other environments (Linux or MacOsX parexempe), install the git package.
+For other environments (Linux or MacOsX), install the git package.
 
 **1. Copy the midiXParser library into your Arduino library directory.**  
 
