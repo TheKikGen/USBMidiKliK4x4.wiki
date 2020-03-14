@@ -5,7 +5,7 @@ For other environments (Linux or MacOsX), install the git package.
 
 **1. Copy the midiXParser library into your Arduino library directory.**  
 
-The Arduino user libraries directory is usually located at "C:\Users\[user name]\Documents\Arduino\libraries".  
+The Arduino user libraries directory is usually located at "C:\Users\  [user name]  \Documents\Arduino\libraries".  
 Open a git bash by clicking on "Git bash here" on the right button menu on Windows 10, or open a terminal console with other OS.  
 CD to your Arduino libraries user directory, then clone the midiXParser repository  :  
 ````
