@@ -1,0 +1,59 @@
+I assume that you have an Arduino environment ready to use with STM32DUINO, and a Bluepill card on which you have downloaded the stm32duino bootloader.  If not, please refer to page xxxxx.
+
+You also need GIT which you can find at https://gitforwindows.org/ for Windows 10.  
+For other environments (Linux or MacOsX parexempe), install the git package.
+
+**1. Copy the midiXParser library into your Arduino library directory.**  
+
+The Arduino user libraries directory is usually located at "C:\Users\[user name]\Documents\Arduino\libraries".  
+Open a git bash by clicking on "Git bash here" on the right button menu on Windows 10, or open a terminal console with other OS.  
+CD to your Arduino libraries user directory, then clone the midiXParser repository  :  
+````
+$ cd "/c/Users/thekikgen/Documents/Arduino/libraries"
+$ git clone https://github.com/TheKikGen/midiXparser.git
+Cloning into 'midiXparser'...
+remote: Enumerating objects: 52, done.
+remote: Counting objects: 100% (52/52), done.
+remote: Compressing objects: 100% (41/41), done.
+remote: Total 244 (delta 22), reused 27 (delta 11), pack-reused 192
+Receiving objects: 100% (244/244), 79.37 KiB | 883.00 KiB/s, done.
+Resolving deltas: 100% (133/133), done.
+````
+
+**2. Get the source of UsbMidiKlik4x4**
+
+In a bash command window, create a working directory (e.g. "ArduinoProjects" in your documents folder), and clone the UsbMidiKlik4x4 repository :  
+
+````
+$ mkdir "/c/Users/thekikgen/Documents/ArduinoProjects/"
+$ cd "/c/Users/thekikgen/Documents/ArduinoProjects/"
+$ git clone https://github.com/TheKikGen/USBMidiKliK4x4.git
+Cloning into 'USBMidiKliK4x4'...
+remote: Enumerating objects: 69, done.
+remote: Counting objects: 100% (69/69), done.
+remote: Compressing objects: 100% (63/63), done.
+remote: Total 1043 (delta 39), reused 14 (delta 6), pack-reused 974
+Receiving objects: 100% (1043/1043), 27.17 MiB | 1.31 MiB/s, done.
+Resolving deltas: 100% (695/695), done.
+$
+````
+
+**3. Build the firmware and upload it to your Bluepill**
+
+As no make script is generated with Arduino projects, you must open the Arduino IDE, usually by double-clicking on the UsbMidiKliK4x4.ino file to build the firmware.  
+
+In the "tool" menu, choose :  
+. "Generic STM32F103C series" as board type  
+. "Fastest -O3" as optimize option  
+. "STM32F103C8 (20k RAM.64k Flash)" as variant  
+. "72 Mhz" as CPU speed  
+. "STM32duino bootloader" as upload method  
+  
+
+ 
+
+
+
+
+
+
