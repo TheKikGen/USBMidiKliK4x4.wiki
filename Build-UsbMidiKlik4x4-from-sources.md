@@ -62,9 +62,25 @@ Connect the Bluepill to the USB port of your computer and then clic on the right
 When you will see a prompt saying _"Assuming the board is in perpetual bootloader mode and continuing to attempt dfu programming..."_ , presse the reset button on the Bluepill to enable DFU mode. The firmware will be uploaded immediatly.
 
 If the firmware was correctly uploaded, the LED will flash rapidly, indicating that the USBMidiKlik4x4 "configuration mode" is enabled.  Reset the Bluepill again, and you should see the USBMidiKlik4x4 in your preferred midi software.
+````
+Searching for DFU device [1EAF:0003]...
+Found it!
 
-
-
+Opening USB Device 0x1eaf:0x0003...
+Found Runtime: [0x1eaf:0x0003] devnum=1, cfg=0, intf=0, alt=2, name="STM32duino bootloader v1.0  Upload to Flash 0x8002000"
+Setting Configuration 1...
+Claiming USB DFU Interface...
+Setting Alternate Setting ...
+Determining device status: state = dfuIDLE, status = 0
+dfuIDLE, continuing
+Transfer Size = 0x0400
+bytes_per_hash=1234
+Starting download: [##################################################] finished!
+state(8) = dfuMANIFEST-WAIT-RESET, status(0) = No error condition is present
+error resetting after download: usb_reset: could not reset device, win error: Un périphérique qui n’existe pas a été spécifié.
+Done!
+````
+NB : The "error resetting after download error" is normal with the Bluepill because no reset line exists.
 
 
  
