@@ -3,7 +3,7 @@ I assume that you have an Arduino environment ready to use with STM32DUINO, and 
 You will also need GIT which you can find at https://gitforwindows.org/ for Windows 10.  
 For other environments (Linux or MacOsX), install the git package.
 
-**1. Copy the midiXParser library into your Arduino library directory.**  
+**1. Copy the midiXParser and Pulse libraries into your Arduino library directory.**  
 
 The Arduino user libraries directory is usually located at "C:\Users\  [user name]  \Documents\Arduino\libraries".  
 Open a git bash by clicking on "Git bash here" on the right button menu on Windows 10, or open a terminal console with other OS.  
@@ -18,6 +18,12 @@ remote: Compressing objects: 100% (41/41), done.
 remote: Total 244 (delta 22), reused 27 (delta 11), pack-reused 192
 Receiving objects: 100% (244/244), 79.37 KiB | 883.00 KiB/s, done.
 Resolving deltas: 100% (133/133), done.
+$
+$ git clone https://github.com/TheKikGen/PulseOut.git
+Cloning into 'PulseOut'...
+remote: Enumerating objects: 29, done.
+remote: Total 29 (delta 0), reused 0 (delta 0), pack-reused 29
+Unpacking objects: 100% (29/29), done.
 ````
 
 **2. Get the source of UsbMidiKlik4x4**
