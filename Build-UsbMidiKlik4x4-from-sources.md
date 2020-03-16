@@ -3,7 +3,7 @@ I assume that you have an Arduino environment ready to use with STM32DUINO, and 
 You will also need GIT which you can find at https://gitforwindows.org/ for Windows 10.  
 For other environments (Linux or MacOsX), install the git package.
 
-**1. Copy the midiXParser and Pulse libraries into your Arduino library directory.**  
+**1. Copy the midiXParser and PulseOut libraries into your Arduino library directory.**  
 
 The Arduino user libraries directory is usually located at "C:\Users\  [user name]  \Documents\Arduino\libraries".  
 Open a git bash by clicking on "Git bash here" on the right button menu on Windows 10, or open a terminal console with other OS.  
