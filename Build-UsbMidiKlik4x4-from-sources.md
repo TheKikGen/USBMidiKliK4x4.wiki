@@ -7,9 +7,10 @@ For other environments (Linux or MacOsX), install the git package.
 
 The Arduino user libraries directory is usually located at "C:\Users\  [user name]  \Documents\Arduino\libraries".  
 Open a git bash by clicking on "Git bash here" on the right button menu on Windows 10, or open a terminal console with other OS.  
-CD to your Arduino libraries user directory, then clone the midiXParser repository  :  
+CD to your Arduino libraries user directory, then clone the midiXParser and PulseOut repositories as follow  :  
 ````
 $ cd "/c/Users/thekikgen/Documents/Arduino/libraries"
+$
 $ git clone https://github.com/TheKikGen/midiXparser.git
 Cloning into 'midiXparser'...
 remote: Enumerating objects: 52, done.
