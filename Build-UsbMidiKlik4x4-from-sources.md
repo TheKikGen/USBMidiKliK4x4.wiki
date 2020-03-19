@@ -55,7 +55,7 @@ As no make script is generated with Arduino projects, you must open the Arduino 
 
 In the "tool" menu, choose :  
 . "Generic STM32F103C series" as board type  
-. "Fastest -O3" as optimize option  
+. "Faster -O2" as optimize option  
 . "STM32F103C8 (20k RAM.64k Flash)" as variant  
 . "72 Mhz" as CPU speed  
 . "STM32duino bootloader" as upload method  
