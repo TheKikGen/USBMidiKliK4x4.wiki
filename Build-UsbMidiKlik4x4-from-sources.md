@@ -62,11 +62,11 @@ In the "tool" menu, choose :
 
 <img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/buildfromsource/arduino_ide_menu2.jpg?raw=true"  />  
 
-Connect the Bluepill to the USB port of your computer and then clic on the right arrow icon in the tool bar to compile and upload the firmware. The compilation will start as you will see at the bottom of the screen.  
+Connect the Bluepill to the USB port of your computer and then click on the right arrow icon in the tool bar to compile and upload the firmware. The compilation will start as you will see at the bottom of the screen.  
 
 <img border="0" src="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/buildfromsource/build1.jpg?raw=true"  />  
 
-When you will see a prompt saying _"Assuming the board is in perpetual bootloader mode and continuing to attempt dfu programming..."_ , presse the reset button on the Bluepill to enable DFU mode. The firmware will be uploaded immediatly.
+When the prompt _"Assuming the board is in perpetual bootloader mode and continuing to attempt dfu programming..."_ , appears, press the reset button on the Bluepill to enable DFU mode. The firmware will be uploaded immediatly.
 
 If the firmware was correctly uploaded, the LED will flash rapidly, indicating that the USBMidiKlik4x4 "configuration mode" is enabled.  Reset the Bluepill again, and you should see the USBMidiKlik4x4 in your preferred midi software.
 ````
@@ -88,12 +88,4 @@ error resetting after download: usb_reset: could not reset device, win error: Un
 Done!
 ````
 NB : The "error resetting after download error" is normal with the Bluepill because no reset line exists.
-
-
- 
-
-
-
-
-
 
