@@ -198,7 +198,7 @@ Commands are :
 . Add/Remove/Insert pipe in a slot  
 . Copy slot to another  
 
-**FNID = 00 - Note Changer **  
+**FNID = 00 - Note Changer**  
 
        par1  : 0 Transpose + (par2 = semitones)  
              : 1 Transpose - (par2 = semitones)  
@@ -215,6 +215,15 @@ Commands are :
               01 full velocity  
               02 include range [par2,par3]  
               03 exclude range [par2,par3]  
-       par2 : see above  
-       par3 : see above  
 
+**FNID = 03 - CC changer**
+
+       par1 : 00 map(par2=source cc,par3=dest cc)
+              01 filter include range[par2,par3])
+              02 filter exclude range[par2,par3])
+              03 invert(par2=source or 0x7f=all) : 0=127, 127 = 0
+
+
+**FNID = 03 - Midi Clock Divider**
+
+       par1 : ratio : 1 to 64
