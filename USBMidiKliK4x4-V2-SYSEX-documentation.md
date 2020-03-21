@@ -193,10 +193,10 @@ The sysex message structure is the following :
     F0 77 77 78 10 < Transformation pipeline command <command args>   > F7
 
 Commands are :
-. 01 <slot> Clear slot
-. 02 <0x00 cable | 0x01 jack | 02 | Ithru jack > <00:detach/01:attach> <slot>
-. Add/Remove/Insert pipe in a slot
-. Copy slot to another
+. 01 <slot> Clear slot  
+. 02 <0x00 cable | 0x01 jack | 02 | Ithru jack > <00:detach/01:attach> <slot>  
+. Add/Remove/Insert pipe in a slot  
+. Copy slot to another  
 
 **FNID = 00 - Note Transposer**  
 
