@@ -186,7 +186,9 @@ Default routing is :
 
 The routing is saved in the flash memory, and is activated  immediatly after the update. So it persists after power off.
 
-## Fn 10 - Midi transformation pipeline (ongoing implementation in the MIDITRANS branch)
+## Fn 10 - Midi transformation pipeline  
+
+ (ongoing implementation in the MIDITRANS branch. Still experimental)
 
 The sysex message structure is the following :
 
