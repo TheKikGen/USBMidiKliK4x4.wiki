@@ -198,10 +198,11 @@ Commands are :
 . Add/Remove/Insert pipe in a slot  
 . Copy slot to another  
 
-**FNID = 00 - Note Transposer**  
+**FNID = 00 - Note Changer **  
 
-       par1  : 0 = Add, 1 = Sub
-       par2  : semitones
+       par1  : 0 Transpose + (par2 = semitones)  
+             : 1 Transpose - (par2 = semitones)  
+             : 2 Split       Split point :note >=par2, par3 = midichannel 0 to F  
 
 **FNID = 01 - Midi channel mapping**  
 
@@ -216,3 +217,4 @@ Commands are :
               03 exclude range [par2,par3]  
        par2 : see above  
        par3 : see above  
+
