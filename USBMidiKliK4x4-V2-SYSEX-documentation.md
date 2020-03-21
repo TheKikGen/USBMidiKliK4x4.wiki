@@ -186,3 +186,33 @@ Default routing is :
 
 The routing is saved in the flash memory, and is activated  immediatly after the update. So it persists after power off.
 
+## Fn 10 - Midi transformation pipeline (ongoing implementation in the MIDITRANS branch)
+
+The sysex message structure is the following :
+
+    F0 77 77 78 10 < Transformation pipeline command <command args>   > F7
+
+Commands are :
+. 01 <slot> Clear slot
+. 02 <0x00 cable | 0x01 jack | 02 | Ithru jack > <00:detach/01:attach> <slot>
+. Add/Remove/Insert pipe in a slot
+. Copy slot to another
+
+**FNID = 00 - Note Transposer**  
+
+       par1  : 0 = Add, 1 = Sub
+       par2  : semitones
+
+**FNID = 01 - Midi channel mapping**  
+
+       par1 : source channel. from 0x00 to 0x0F. 0x7F means any channel.  
+       par2 : destination channel from 0x00 to 0x0F  
+
+**FNID = 02 - Midi Velocity changer**
+
+       par1 : 00 half velocity  
+              01 full velocity  
+              02 include range [par2,par3]  
+              03 exclude range [par2,par3]  
+       par2 : see above  
+       par3 : see above  
