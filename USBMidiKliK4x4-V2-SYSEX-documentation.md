@@ -203,7 +203,8 @@ Commands are :
        par1  : 0 Transpose + (par2 = semitones)  
              : 1 Transpose - (par2 = semitones)  
              : 2 Split       Split point :note >=par2, par3 = midichannel 0 to F  
-             : 3 Velo split  Velo value >=par2, par3 = ch 0 to F, par4 = fixed velo or 0 if no change
+             : 3 Velo split  Velo value split point >=par2, par3 = ch 0 to F,   
+                             par4 = fixed velo or 0 if no change
 
 **FNID = 01 - Midi channel mapping**  
 
