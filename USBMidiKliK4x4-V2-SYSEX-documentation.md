@@ -186,6 +186,19 @@ Default routing is :
 
 The routing is saved in the flash memory, and is activated  immediatly after the update. So it persists after power off.
 
+## Fn 10 - Bus mode management
+     
+The sysex message structure is the following :
+
+    F0 77 77 78 10  < command <command args>  >
+      
+Commands are :  
+
+````
+00 Toggle bus mode <00 = off | 01 = ON>  
+01 Set device id   <deviceid 04-08>  
+````
+
 ## Fn 11 - Midi transformation pipeline  
 
  (ongoing implementation in the MIDITRANS branch. Still experimental)
