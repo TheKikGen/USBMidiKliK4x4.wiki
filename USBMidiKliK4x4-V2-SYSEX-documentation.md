@@ -186,7 +186,7 @@ Default routing is :
 
 The routing is saved in the flash memory, and is activated  immediatly after the update. So it persists after power off.
 
-## Fn 10 - Midi transformation pipeline  
+## Fn 11 - Midi transformation pipeline  
 
  (ongoing implementation in the MIDITRANS branch. Still experimental)
 
@@ -195,10 +195,18 @@ The sysex message structure is the following :
     F0 77 77 78 10 < Transformation pipeline command <command args>   > F7
 
 Commands are :
-. 01 <slot> Clear slot  
-. 02 <0x00 cable | 0x01 jack | 02 | Ithru jack > <00:detach/01:attach> <slot>  
-. Add/Remove/Insert pipe in a slot  
-. Copy slot to another  
+````
+00 slot operation  <00 = Copy>   <source slot number 1-8> <dest slot number 1-8>
+                   <01 = Clear>  <Slot number 1-8  0x7F = ALL SLOTS>
+                   <02 = Attach> <Slot number 1-8> <port type : 0 cable | 1 jack serial | 2 Ithru> <port # 0-F>
+                   <03 = Detach> <Slot number 1-8> <port type : 0 cable | 1 jack serial | 2 Ithru> <port # 0-F>
+
+01 pipe operations <00 = Add pipe>            <slot number> <FN id> <par1> <par2> <par3> <par4>
+                   <01 = Insert before>       <slot number> <pipe index 0-n> <FN id> <par1> <par2> <par3> <par4>
+                   <02 = Clear Pipe by Index> <slot number> <pipe index 0-n>
+                   <03 = Clear pipe by fnId>  <slot number> <fn Id>
+                   <04 = ByPass pipe by index>  <slot number> <pipe index 0-n> <byPass:0=no. 1=yes> 
+````
 
 **FNID = 00 - Note Changer**  
 
