@@ -205,7 +205,7 @@ Commands are :
 
 The sysex message structure is the following :
 
-    F0 77 77 78 10 < Transformation pipeline command <command args>   > F7
+    F0 77 77 78 11 < Transformation pipeline command <command args>   > F7
 
 Commands are :
 ````
