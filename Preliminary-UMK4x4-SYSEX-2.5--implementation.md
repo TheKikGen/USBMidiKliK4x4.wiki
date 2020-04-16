@@ -16,16 +16,21 @@ FN Description / sub command
 
 05 Configuration sysex dump
 06 Global functions
+    00 Hardware reset
     01 Identity request
     02 Sysex acknowledgment toggle
     03 Sysex acknowledgment
     04 Factory settings
     05 Clear all (midi, Ithru routing rules and pipelines..)
+    06 Save settings to flash memory
     08 Reboot in configuration mode
-    0A Hardware reset
 0B USB device settings
-    01 Set USB product string
-    02 Set USB vendor id and product id
+    00 Set USB product string
+    01 Set USB vendor id and product id
+0C Midi Clock settings
+    00 Enable/disable midi clock
+    01 Set midi clock bpm
+    02 Enable/disable Midi Time Clock
 0E Intelligent thru mode settings
     00 Reset to default
     01 Disable
@@ -62,6 +67,7 @@ F0 77 77 78 05 <dump address:nn nn nn nn> F7
 -------------------------------------------------------------
 | All                   | 7F 00 00 00
 | USB device settings   | 0B 00 00 00
+| Midi clock settings   | 0C <clock#:0-8> 00 00
 | USB Idle              | 0E 02 00 00
 | IThru routing         | 0E 03 <Jack In> 00
 | In port midi routing  | 0F 01 <in port type:0-2> <in port>
@@ -69,11 +75,14 @@ F0 77 77 78 05 <dump address:nn nn nn nn> F7
 | In port attached slot | 11 00 <in port type:0-3> <in port>
 | Pipes in slot         | 11 01 <slot> <pipe index>
 -------------------------------------------------------------
-in port: 0-F
+Clock #: 0-8    in port: 0-F
 port type : cable = 0 | jack = 1 | virtual:2 | ithru = 3
 
 -------------------------------------------------------------------------------
 06 Global functions
+
+06 00 Hardware reset
+F0 77 77 78 06 0A F7
 
 06 01 Identity request
 F0 77 77 78 06 01 F7
@@ -91,20 +100,39 @@ The device will reboot after the command.
 06 05 Clear all (midi, Ithru routing rules and pipelines..)
 F0 77 77 78 06 05 F7
 
+06 06 Save settings to flash memory
+F0 77 77 78 06 06 F7
+
 06 08 Reboot in configuration mode
 F0 77 77 78 06 08 F7
-
-06 0A Hardware reset
-F0 77 77 78 06 0A F7
 
 -------------------------------------------------------------------------------
 0B USB device settings
 
 0B 00 Set USB product string
-F0 77 77 78 0B 01 <usb product string not accentuated> F7
+F0 77 77 78 0B 00 <usb product string not accentuated> F7
 
-0B 01 0C Set USB vendor ID and product ID
-F0 77 77 78 0B 02 <vendor id:nn nn nn nn> <product id:nn nn nn nn> F7
+0B 01 Set USB vendor ID and product ID
+F0 77 77 78 0B 01 <vendor id:nn nn nn nn> <product id:nn nn nn nn> F7
+
+-------------------------------------------------------------------------------
+0C Midi Clock settings
+
+0C 00 Enable/disable midi clock
+F0 77 77 78 0C 00 <clock #:0-3> <disable:0 enabled:1> F7
+
+0C 01 Set midi clock bpm
+F0 77 77 78 0C 01 <clock #:0-3> <bpm: msbn lsbn1 lsbn2> F7
+Each 4 bits hex digit nibble must be serialized from the MSB to the LSB.
+Bpm value must be x 10, and between 100 (10 bpm) and 3000 (300 bpm)
+
+0C 02 Enable/disable Midi Time Clock
+F0 77 77 78 0C 02 <clock #:0-3> <disable MTC:0 enabled MTC:1> F7
+
+If clock # = 7F, then all clocks are updated (MTC must be set individually).
+Due to the frequency of change, the clock state or BPM are not stored into
+the flash memory after the execution of the sysex command.
+However, the global function "Save settings" (06) can be used to save clocks.
 
 -------------------------------------------------------------------------------
 0E Intelligent thru
@@ -120,7 +148,7 @@ F0 77 77 78 0E 02 < Number of 15s periods: 00-7F > F7
 
 0E 03 Set jack routing
 F0 77 77 78 0E 03 <JackIn port > [<out port type> [<out ports list: nn...nn>] ] F7
-Allowed port type : jack=1 | virtual=2   port:0-F  out por type/ports list are optional.
+Allowed port type : jack=1 | virtual=2   port:0-F  out port type/ports list are optional.
 If only jackin is passed, this toggle on/off IThru if output ports exist.
 If no out ports list passed, the entire out type will be cleared.
 
@@ -133,7 +161,7 @@ F0 77 77 78 0F 00 F7
 0F 01 Set midi port routing
 F0 77 77 78 0F 01 <in port type> <in port> <out port type>[out ports list: nn...nn] F7
 port type : cable = 0 |jack=1 | virtual=2   port : 0-F out ports list is optional
-A virtual port can't be routed on itself.
+A virtual port can't be routed to another virtual port.
 
 -------------------------------------------------------------------------------
 10 Bus mode
@@ -191,6 +219,8 @@ F0 77 77 78 11 01 05 <slot:1-8> <pipe index:nn> <no bypass:0 | bypass:1> F7
 |         |                    |  Sys.cmn :0010 (2) |                    |                    |
 |         |                    |  realtime:0100 (4) |                    |                    |
 |         |                    |  sysex   :1000 (8) |                    |                    |
+|         |   MidiStatus       |   include:0        | status1:80-FF      OR  status2:80-FF    |
+|         |  dble filter:1     |   exclude:1        | (sysex not allowed)|  if par4 unused:0  |
 |---------+--------------------+--------------------+--------------------+--------------------|
 | NOTECHG |    transpose+:0    |   semitone:00-7F   |     00 (unused)    |     00 (unused)    |
 |   01    |    transpose-:1    |   semitone:00-7F   |     00 (unused)    |     00 (unused)    |
@@ -232,4 +262,5 @@ F0 77 77 78 11 01 05 <slot:1-8> <pipe index:nn> <no bypass:0 | bypass:1> F7
 |         |                    |                    |         add:2      |     value:0-7F     |
 |         |                    |                    |         sub:3      |     value:0-7F     |
 -----------------------------------------------------------------------------------------------
+
 ``````
