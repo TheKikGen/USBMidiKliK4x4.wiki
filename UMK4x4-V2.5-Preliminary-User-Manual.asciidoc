@@ -62,7 +62,7 @@ Features
 |16 MIDI IN / 16 MIDI OUT Support | Support 15 JACK IN / 15 JACK OUT in bus mode
 | Complex routing rules | Configurables by sysex or from an interactive user menu; allowing MIDI MERGE, SPLIT easily on any ports available. Ability to route any USB IN to any USB OUT/ MIDI OUT. 
 | Midi messages filtering | channel voice, system common, realtime, sysex
-| Midi messages transformation engine | Powerfull "pipeline" feature allowing to modify an incoming midi message a chain of transformation functions, e.g., transpose notes, split, map channel to another, map CC to another, etc....
+| Midi messages transformation engine | Powerfull "pipeline" feature allowing to modify an incoming midi message within a chain of transformation functions, e.g., transpose notes, split, map channel to another, map CC to another, etc....
 | Configuration with SYSEX and/or and interactive menu from a serial USB terminal | Sysex to switch to configuration menu serial mode instead of MIDI USB.  Hardware reset remotely by Sysex.  
 |Support of big SYSEX dump files transmission | Unbuffered sysex, processed on on the fly, allowing unlimited size of sysex 
 | USB identification customization | USB device ProductStringName, Vendor and Product Ids can be changed easily by the user
@@ -70,7 +70,6 @@ Features
 | Intellithru mode | Possibility to define a second level of routing rules automatically activated when USB is idle or unavailable after a certain delay
 | Stackable interfaces | Until 5 interfaces can be "stacked" in "bus mode" , to get 6x6, 9x9, 15x15 physical midi ports and 16x16 USB.
 |===
-
 
 UMK4X4 can be used in two ways : the USB host mode or the standalone mode. 
 
@@ -103,12 +102,24 @@ Some units are currently available at Tindie :
 image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png[width=10%]
 https://www.tindie.com/products/thekikgenlabs/usb-midi-interface-3-io-with-routing-features/
 
-I have also designed a variant version of this PCB without DIN jacks, to allow a deported DIN 5 rail. Contact me for more details.
+A variant version of this PCB without DIN jacks is available, to allow a deported DIN 5 rail. 
+Contact me for more details.
 
 image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg[width=50%]
 
-Architecture Overview
-~~~~~~~~~~~~~~~~~~~~~
+Installation
+~~~~~~~~~~~~
+
+Uploading th TKG-HID bootloader firmware
+----------------------------------------
+dddddd
+
+Uploading the UMK4x4 2.5 firmware
+---------------------------------
+ddddd
+
+Typical setup
+-------------
 
 Ableton Push 2 is connected to the host computer via USB 2.0. The USB
 interface provides two MIDI ports and a display interface, which are
