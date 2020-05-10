@@ -51,9 +51,12 @@ You can read about the detailed hack here :  https://github.com/TheKikGen/USBMid
 The 2.5 is a major release of USBMIDIKLIK4x4 (aka UMK4X4), and is not compatible with previous versions.
 This manual describes how you can communicate and configure UMK4x4 with the host computer via the USB link.
 
-UMK4X4 can be used in two ways : the USB mode or the standalone mode.
-USB mode allows the interface to be used with MIDI software when connected to a computer, called a "host.
-Standalone mode allows the interface to be used without connection to the host, powered only by the USB port with, for example, a phone charger.  In this mode only the DIN midi jacks are used.
+UMK4X4 can be used in two ways : the USB mode or the standalone mode. 
+
+USB mode allows the interface to be used with MIDI software when connected to a computer, called a "host. 
+
+Standalone mode allows the interface to be used without connection to the host, powered only by the USB port with, for example, a phone charger.  In this mode only the DIN midi jacks are used. 
+
 An intermediate USB mode, called "Intelligent Midi Thru" (ITHRU), allows to switch to standalone mode if no midi message is received after a certain user-defined delay. 
 
 Hardware support
@@ -64,6 +67,9 @@ UMX4X4 can be installed or adapted to a great variety of boards based on the STM
 image::https://jeelabs.org/img/2016/DSC_5474.jpg[width=30%]
 
 The STM32F103C8T6 board — also called Blue Pill (picture above) — is the preferred board for UMK4x4 because of its low cost (around 2$) and the 3 IN / 3 OUT midi ports capability.  Obviously, the Miditech Midiface 4x4 (4 midi in/out) can be used, as it was the original POC for this project.
+
+I have designed a board, which can be considered as a "midi shield" for the bluepill, allowing to have a midi compliant interface with 3 midi DIN in/out ports.
+
 
 Architecture Overview
 ~~~~~~~~~~~~~~~~~~~~~
