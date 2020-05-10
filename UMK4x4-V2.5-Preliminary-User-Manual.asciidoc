@@ -57,7 +57,7 @@ UMK4x4 overview
 Features
 ~~~~~~~~
 
-[cols=","]
+[cols="50%,50%"]
 |===
 |16 MIDI IN / 16 MIDI OUT Support | Support 15 JACK IN / 15 JACK OUT in bus mode
 | Complex routing rules | Configurables by sysex or from an interactive user menu; allowing MIDI MERGE, SPLIT easily on any ports available. Ability to route any USB IN to any USB OUT/ MIDI OUT. 
