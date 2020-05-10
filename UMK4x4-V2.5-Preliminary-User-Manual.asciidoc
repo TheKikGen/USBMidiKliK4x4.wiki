@@ -47,12 +47,8 @@ product/vendor ID and serial, and, according to the Miditech support, as that us
 
 You can read about the detailed hack here :  https://github.com/TheKikGen/USBMidiKliK4x4/wiki/The-Miditech-Midiplus-4x4-hack-and-STM32Duino[The Miditech 4x4 hack and STM32Duino].
 
-
 The 2.5 is a major release of USBMIDIKLIK4x4 (aka UMK4X4), and is not compatible with previous versions.
 This manual describes how you can communicate and configure UMK4x4 with the host computer via the USB link.
-
-Purpose
-~~~~~~~
 
 UMK4X4 can be used in two ways : the USB mode or the standalone mode.
 USB mode allows the interface to be used with MIDI software when connected to a computer, called a "host.
@@ -62,8 +58,10 @@ An intermediate USB mode, called "Intelligent Midi Thru" (ITHRU), allows to swit
 Hardware support
 ~~~~~~~~~~~~~~~~
 
-UMX4X4 can be installed or adapted to a great variety of boards based on the STM32F1 microcontrollers, and especially the STM32F103.  
-image::https://jeelabs.org/img/2016/DSC_5474.jpg
+UMX4X4 can be installed or adapted to a great variety of boards based on the STM32F1 microcontrollers, and especially the STM32F103.
+  
+image::https://jeelabs.org/img/2016/DSC_[width=30%]
+
 The STM32F103C8T6 board — also called Blue Pill (picture above) — is the preferred board for UMK4x4 because of its low cost (around 2$) and the 3 IN / 3 OUT midi ports capability.  Obviously, the Miditech Midiface 4x4 (4 midi in/out) can be used, as it was the original POC for this project.
 
 Architecture Overview
