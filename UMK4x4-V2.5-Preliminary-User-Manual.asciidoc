@@ -51,13 +51,37 @@ You can read about the detailed hack here :  https://github.com/TheKikGen/USBMid
 The 2.5 is a major release of USBMIDIKLIK4x4 (aka UMK4X4), and is not compatible with previous versions.
 This manual describes how you can communicate and configure UMK4x4 with the host computer via the USB link.
 
-UMK4X4 can be used in two ways : the USB mode or the standalone mode. 
+UMK4x4 overview
+---------------
 
-USB mode allows the interface to be used with MIDI software when connected to a computer, called a "host. 
+Features
+~~~~~~~~
+
+* 16 MIDI IN / 16 MIDI OUT Support
+* Support 15 JACK IN / 15 JACK OUT in bus mode
+* Configuration with SYSEX and/or and interactive menu from a serial USB terminal
+* Complex routing rules also configurables by sysex or from an interactive user menu
+* Routing rules allowing MIDI MERGE, SPLIT easily on any ports available.
+* Ability to route any USB IN to any USB OUT/ MIDI OUT
+* Midi messages filtering : channel voice, system common, realtime, sysex
+* Support of very big SYSEX dump files transmission
+* Hardware reset remotely by Sysex
+* Sysex to switch to configuration menu serial mode instead of MIDI USB
+* USB device ProductStringName, Vendor and Product Ids can be changed easily
+* STANDALONE Mode : can be used as a standalone MIDI routing box without connecting any host to the USB
+* Intellithru mode : possibility to define a second level of routing rules when USB is idle or unavailable
+* Stackable : several interfaces can be "stacked" in bus mode , to get 6x6, 9x9, 15x15 physical midi ports, 16x16 USB.
+
+UMK4X4 can be used in two ways : the USB host mode or the standalone mode. 
+
+Host USB mode allows the interface to be used with MIDI software when connected to a computer, called a "host. 
 
 Standalone mode allows the interface to be used without connection to the host, powered only by the USB port with, for example, a phone charger.  In this mode only the DIN midi jacks are used. 
 
-An intermediate USB mode, called "Intelligent Midi Thru" (ITHRU), allows to switch to standalone mode if no midi message is received after a certain user-defined delay. 
+An intermediate USB mode, called "Intelligent Midi Thru" (ITHRU), allows to switch to standalone mode if no midi message is received after a certain user-defined delay.
+ 
+From the version 2.0, the "bus mode" allows to aggregate until 5 boards, each hosting a Bluepill , forming then a one virtual 15x15 ports interface (see bus mode).
+
 
 Hardware support
 ~~~~~~~~~~~~~~~~
