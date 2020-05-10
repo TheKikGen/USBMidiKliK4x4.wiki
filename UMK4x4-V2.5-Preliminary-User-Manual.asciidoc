@@ -76,7 +76,7 @@ The board is USB Powered, so no additional power supply necessary. It works driv
 
 Some units are currently available at Tindie :
 
-image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png[width=50%]
+image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png[width=10%]
 https://www.tindie.com/products/thekikgenlabs/usb-midi-interface-3-io-with-routing-features/
 
 I have also designed a variant version of this PCB without DIN 5 female, to allow a deported DIN 5 rail.
