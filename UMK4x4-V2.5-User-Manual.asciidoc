@@ -45,7 +45,7 @@ Needing more midi jacks, I bought a second Miditech interface, but I discovered 
 2 Miditech / Midiplus MIDI USB 4X4 on the same computer to get 8x8. This is mainly because of identical 
 product/vendor ID and serial, and, according to the Miditech support, as that usb midi interface is not updateable at all, I was stucked....That was motivating me enough to go deep in the detail, and try, at less to change the PID or VID.
 
-Read about the detailed hack here [The-Miditech-Midiplus-4x4-hack-and-STM32Duino](The-Miditech-Midiplus-4x4-hack-and-STM32Duino)
+You can read about the detailed hack here [The-Miditech-Midiplus-4x4-hack-and-STM32Duino](The-Miditech-Midiplus-4x4-hack-and-STM32Duino)
 
 The 2.5 is a major release of USBMIDIKLIK4x4 (aka UMK4X4), and is not compatible with previous versions.
 This manual describes how you can communicate and configure UMK4x4 with the host computer via the USB link.
