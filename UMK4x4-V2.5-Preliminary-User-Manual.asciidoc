@@ -57,20 +57,20 @@ UMK4x4 overview
 Features
 ~~~~~~~~
 
-* 16 MIDI IN / 16 MIDI OUT Support
-* Support 15 JACK IN / 15 JACK OUT in bus mode
-* Configuration with SYSEX and/or and interactive menu from a serial USB terminal
-* Complex routing rules also configurables by sysex or from an interactive user menu
-* Routing rules allowing MIDI MERGE, SPLIT easily on any ports available.
-* Ability to route any USB IN to any USB OUT/ MIDI OUT
-* Midi messages filtering : channel voice, system common, realtime, sysex
-* Support of very big SYSEX dump files transmission
-* Hardware reset remotely by Sysex
-* Sysex to switch to configuration menu serial mode instead of MIDI USB
-* USB device ProductStringName, Vendor and Product Ids can be changed easily
-* STANDALONE Mode : can be used as a standalone MIDI routing box without connecting any host to the USB
-* Intellithru mode : possibility to define a second level of routing rules when USB is idle or unavailable
-* Stackable : several interfaces can be "stacked" in bus mode , to get 6x6, 9x9, 15x15 physical midi ports, 16x16 USB.
+[cols=","]
+|===
+|16 MIDI IN / 16 MIDI OUT Support | Support 15 JACK IN / 15 JACK OUT in bus mode
+| Complex routing rules | Configurables by sysex or from an interactive user menu; allowing MIDI MERGE, SPLIT easily on any ports available. Ability to route any USB IN to any USB OUT/ MIDI OUT. 
+| Midi messages filtering | channel voice, system common, realtime, sysex
+| Midi messages transformation engine | Powerfull "pipeline" feature allowing to modify an incoming midi message a chain of transformation functions, e.g., transpose notes, split, map channel to another, map CC to another, etc....
+| Configuration with SYSEX and/or and interactive menu from a serial USB terminal | Sysex to switch to configuration menu serial mode instead of MIDI USB.  Hardware reset remotely by Sysex.  
+|Support of big SYSEX dump files transmission | Unbuffered sysex, processed on on the fly, allowing unlimited size of sysex 
+| USB identification customization | USB device ProductStringName, Vendor and Product Ids can be changed easily by the user
+| STANDALONE Mode | MIDI routing without connecting any host to the USB
+| Intellithru mode | Possibility to define a second level of routing rules automatically activated when USB is idle or unavailable after a certain delay
+| Stackable interfaces | Until 5 interfaces can be "stacked" in "bus mode" , to get 6x6, 9x9, 15x15 physical midi ports and 16x16 USB.
+|===
+
 
 UMK4X4 can be used in two ways : the USB host mode or the standalone mode. 
 
