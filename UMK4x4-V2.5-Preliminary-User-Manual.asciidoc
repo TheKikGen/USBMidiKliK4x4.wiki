@@ -215,37 +215,39 @@ Sysex Commands
 ~~~~~~~~~~~~~~
 
 The sysex system exclusive ("sysex") commands are vendor-specific MIDI
-messages used to configure Push 2 and retrieve device states.
+messages used to configure UMK4X4 and retrieve device states.
 
 General Command Format
 ^^^^^^^^^^^^^^^^^^^^^^
 
-All sysex messages to and from Push 2 - except for device inquiry - have
-the format given in the table below.
+All sysex messages to and from UMK4X4 have the format given in the table below.
 
-Sysex messages sent to Push 2 are called commands, messages sent back to
-the host are called replies. Push 2 sends replies only as reaction to commands,
-no spontaneous sysex messages are sent. The reply id is always equal to the
+Sysex messages sent to UMK4X4 are called commands, messages sent back to
+the host are called replies. UMK4X4 sends replies only as reaction to commands,
+no spontaneous sysex messages are sent. The reply id is most of the time equal to the
 corresponding command id, although the argument list usually differs.
 
 Commands should not be nested. Before sending the next command
 the host should wait for the reply, if any is expected, of the previous command.
 Otherwise, pending replies might be dropped.
 
+The system exclusive messages format is the following :
+
+SYSEX ARE ONLY INTERPRETED ON CABLE 0 OR MIDI IN JACK 1.
+
 .General Sysex Format
 [cols="20%,80%",options="header"]
 |===
 |Message Data|Description
 |++0xF0++           | SOX (start of sysex)
-|++0x00 0x21 0x1D++ | Ableton sysex ID assigned by the MIDI Manufacturers Association
-|++0x01++           | Device ID. Probably not needed for USB devices,
+|++0x77++           | Manufacturer. The KikGen Labs sysex ID.  Know that it is a totally unofficial Id.
+|++0x77++           | Device ID. Probably not needed for USB devices,
                       but this is what most manufacturers do.
-|++0x01++           | Model ID
+|++0x78++           | Model ID
 |_ID_               | Command or reply ID (7 bits unsigned integer)
 |_Arguments_        | A number of 7 bit values depending on command or reply ID +
-                      (the maximum number of arguments is 17)
 |++0xF7++           | EOX (end of sysex)
-2+|Example: ++[F0 00 21 1D 01 01 **14 04 03 42** F7]++ = command with ID +0x14+ and arguments ++0x04 0x03 0x42++
+2+|Example: ++[ F0 77 77 78 06 08 F7 ]++ = command with ID +0x06+ and argument ++0x08++
 |===
 
 Command List
