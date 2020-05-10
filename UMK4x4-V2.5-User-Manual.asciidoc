@@ -1,8 +1,8 @@
-Ableton Push 2 MIDI and Display Interface Manual
-================================================
-:author:    Ableton AG
-:date:      Jan. 24, 2017
-:revision:  1.1
+USBMIDIKLIK V2.5 User Manual
+============================
+:author:    The KikGen Labs
+:date:      May. 10, 2020
+:revision:  1.0
 :numbered:
 :toc:
 :toclevels: 3
@@ -15,36 +15,17 @@ Revision History
 [cols=",,,",options="header"]
 |===
 |Document Version  |Firmware Version |Date          |Changes
-|1.0               |1.0.47           |Feb. 26, 2016 |Initial Version
-|1.1               |1.0.60           |Jan. 24, 2017 |Pad Settings,
-                                                     Pedal Configuration,
-                                                     Dual MIDI mode
+|1.0               |2.5.0            |Feb. 26, 2016 |Initial Version
 |===
 
-(C) Copyright 2016-2017 Ableton AG. All rights reserved. Made in Germany.
+(C) The KikGen Labs 2018-2020. 
 
-The content of this manual is subject to German Law.
-A license to use this manual is hereby granted. No other license,
-express or implied, is granted or intended hereby. Any further use of
-this document, including but not limited to the reproduction and
-distribution, requires the prior written consent by Ableton. The content
-of this manual serves the purpose of providing non-binding
+The content of this manual serves the purpose of providing non-binding
 information only and shall not be construed as a commitment of any
-kind by Ableton and can be subject to change at any time without notice.
+kind by The KikGen Labs and can be subject to change at any time without notice.
 Despite making every effort to ensure that the information contained in
-this manual is accurate, Ableton shall not be liable for
-potential errors or inaccuracies, except for intent or gross negligence.
-
-Ableton intentionally omits certain parts of the described interface.
-These omissions are indicated separately within the document.
-Ableton shall not be liable under any theory of liability for any direct,
-indirect, incidental, special, consequential or exemplary damages that
-may be incurred by the user overriding the intentional omissions and their
-related warnings.
-
-"Ableton" and "Push" as well as their respective logos are registered
-trademarks of Ableton AG. All other product and company names are trademarks
-or registered trademarks of their respective owners.
+this manual is accurate, The KikGen Labs shall not be liable for
+potential errors or inaccuracies.
 
 toc::[]
 
