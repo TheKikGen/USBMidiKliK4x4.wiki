@@ -66,7 +66,7 @@ Features
 | Midi messages filtering | channel voice, system common, realtime, sysex
 | Midi messages transformation engine | Powerfull "pipeline" feature allowing to modify an incoming midi message within a chain of transformation functions, e.g., transpose notes, split, map channel to another, map CC to another, etc....
 | Configuration with SYSEX and/or and interactive menu from a serial USB terminal | Sysex to switch to configuration menu serial mode instead of MIDI USB.  Hardware reset remotely by Sysex.  
-|Support of big SYSEX dump files transmission | Unbuffered sysex, processed on on the fly, allowing unlimited size of sysex 
+|Support of big SYSEX dump files transmission | Unlimited size , unbuffered, processed on the fly sysex 
 | USB identification customization | USB device ProductStringName, Vendor and Product Ids can be changed easily by the user
 | STANDALONE Mode | MIDI routing without connecting any host to the USB
 | Intellithru mode | Possibility to define a second level of routing rules automatically activated when USB is idle or unavailable after a certain delay
