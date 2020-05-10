@@ -60,7 +60,7 @@ Hardware support
 
 UMX4X4 can be installed or adapted to a great variety of boards based on the STM32F1 microcontrollers, and especially the STM32F103.
   
-image::https://jeelabs.org/img/2016/DSC_[width=30%]
+image::https://jeelabs.org/img/2016/DSC_5474.jpg[width=30%]
 
 The STM32F103C8T6 board — also called Blue Pill (picture above) — is the preferred board for UMK4x4 because of its low cost (around 2$) and the 3 IN / 3 OUT midi ports capability.  Obviously, the Miditech Midiface 4x4 (4 midi in/out) can be used, as it was the original POC for this project.
 
