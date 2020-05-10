@@ -1,3 +1,10 @@
+```
+        __ __| |           |  /_) |     ___|             |           |
+           |   __ \   _ \  ' /  | |  / |      _ \ __ \   |      _` | __ \   __|
+           |   | | |  __/  . \  |   <  |   |  __/ |   |  |     (   | |   |\__ \
+          _|  _| |_|\___| _|\_\_|_|\_\\____|\___|_|  _| _____|\__,_|_.__/ ____/
+```
+
 USBMIDIKLIK V2.5 User Manual
 ============================
 :author:    The KikGen Labs
@@ -15,7 +22,7 @@ Revision History
 [cols=",,,",options="header"]
 |===
 |Document Version  |Firmware Version |Date          |Changes
-|1.0               |2.5.0            |Feb. 26, 2016 |Initial Version
+|1.0               |2.5.0            |May. 10, 2020 |Initial Version
 |===
 
 (C) The KikGen Labs 2018-2020. 
@@ -31,11 +38,17 @@ toc::[]
 
 Introduction
 ------------
+image::https://github.com/TheKikGen/USBMidiKliK4x4/wiki/miditech-hack/miditech-midifacebox1.jpg[width=30%]
 
-The second release of the Push device (called "Push 2" in this document)
-was introduced by Ableton in November 2015. This MIDI and Display Interface
-Manual describes how Push 2 communicates with the host computer via
-the USB link.
+The story of this project starts with a hack of the MIDIPLUS/MIDITECH MidiFace 4x4 USB to MIDI interface. 
+Needing more midi jacks, I bought a second Miditech interface, but I discovered it was not possible to use 
+2 Miditech / Midiplus MIDI USB 4X4 on the same computer to get 8x8. This is mainly because of identical 
+product/vendor ID and serial, and, according to the Miditech support, as that usb midi interface is not updateable at all, I was stucked....That was motivating me enough to go deep in the detail, and try, at less to change the PID or VID.
+
+Read about the detailed hack here [The-Miditech-Midiplus-4x4-hack-and-STM32Duino](The-Miditech-Midiplus-4x4-hack-and-STM32Duino)
+
+The 2.5 is a major release of USBMIDIKLIK4x4 (aka UMK4X4), and is not compatible with previous versions.
+This manual describes how you can communicate and configure UMK4x4 with the host computer via the USB link.
 
 Purpose
 ~~~~~~~
