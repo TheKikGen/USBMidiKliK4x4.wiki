@@ -70,22 +70,19 @@ The STM32F103C8T6 board — also called Blue Pill (picture above) — is the pre
 
 I have also designed a board, which can be considered as a "midi shield" for the bluepill, to easily transform that cheap uC board to a powerful 3 IN/OUT MIDI compliant interface.
 
-image::https://2.bp.blogspot.com/-wo1H27RQYiU/XDzO9VG3vdI/AAAAAAAAAWA/KehLjyXhLTg_nmjjmEkO7LZtY5H83Rr-ACLcBGAs/s1600/20190113_221557.jpg[width=30%]
+image::https://2.bp.blogspot.com/-wo1H27RQYiU/XDzO9VG3vdI/AAAAAAAAAWA/KehLjyXhLTg_nmjjmEkO7LZtY5H83Rr-ACLcBGAs/s1600/20190113_221557.jpg[width=50%]
 
 The board is USB Powered, so no additional power supply necessary. It works driverless as a class compliant device, with Windows XP SP3, Vista 32 and 64 Bit, Windows 7 / 8 / 10   32 and 64 Bit, and Mac OS X, Linux ALSA, Akai MPC Live/X/Force, IOS, Android.
 
 Some units are currently available at Tindie :
 
-image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png
+image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png[width=50%]
 https://www.tindie.com/products/thekikgenlabs/usb-midi-interface-3-io-with-routing-features/
 
 I have also designed a variant version of this PCB without DIN 5 female, to allow a deported DIN 5 rail.
 Contact me for more details.
 
-image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg[width=30%]
-
-
-https://camo.githubusercontent.com/d64fc54c64eb25d8bbd78736af2f9692ea6b3801/68747470733a2f2f322e62702e626c6f6773706f742e636f6d2f2d776f3148323752515969552f58447a4f395647337664492f41414141414141414157412f4b65684c6a7958684c54675f6e6d6a6a6d456b4f374c5a74593548383352722d41434c63424741732f73313630302f32303139303131335f3232313535372e6a7067
+image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg[width=50%]
 
 Architecture Overview
 ~~~~~~~~~~~~~~~~~~~~~
