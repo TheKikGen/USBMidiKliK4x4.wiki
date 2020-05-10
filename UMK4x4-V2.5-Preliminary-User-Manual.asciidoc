@@ -54,32 +54,15 @@ This manual describes how you can communicate and configure UMK4x4 with the host
 Purpose
 ~~~~~~~
 
-The most common way to use Push 2 is with Ableton Live. When Live sees the
-device, it automatically starts the "Push 2 script", which provides all the
-well-known functions of Push 2. Some users don't want to limit their use
-of Push 2 to these standard functions, though. They want to develop their own
-extensions or applications. These communicate with the Push 2 device either
-from within Live (for example, from Max for Live) or from external applications,
-which either run in parallel to Live or standalone.
+UMK4X4 can be used in two ways : the USB mode or the standalone mode.
 
-This document is intended to give the necessary information into the hands
-of technically skilled people who want to build such customized applications.
-The described interfaces allow to control the Push 2 LEDs and the
-display as well as to receive events from the controls like buttons,
-pads, encoders etc. Also, commands suitable to modify the default settings
-of the device are documented, for example to set color table entries,
-pad curves etc.
+USB mode allows the interface to be used with MIDI software when connected to a computer, called a "host.
 
-Some parts of the interface are not intended for public use and are therefore
-not documented. This mainly concerns things that could damage the device, like
-hacked firmware updates, or that could destroy calibration data gathered by
-measurements in the factory and saved in the Push 2 flash memory. There are
-some diagnostic features which are not documented, because they might be changed
-by Ableton whenever needed, are not tested as thoroughly as the documented
-functions and usually put an extra burden on the device that could
-compromise some of the regular functions. Please, don't try to program the
-Push 2 MIDI interface yourself if you can't make sure that undocumented
-or reserved commands and arguments are avoided.
+Standalone mode allows the interface to be used without connection to the host, powered only by the USB port with, for example, a phone charger.  In this mode only the DIN midi jacks are used.
+
+An intermediate USB mode, called "Intelligent Midi Thru" (ITHRU), allows to switch to standalone mode if no midi message is received after a certain user-defined delay. 
+
+
 
 Architecture Overview
 ~~~~~~~~~~~~~~~~~~~~~
