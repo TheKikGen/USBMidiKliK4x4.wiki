@@ -21,10 +21,10 @@ Read about the detailed hack here [The-Miditech-Midiplus-4x4-hack-and-STM32Duino
 
 [Sysex for firmware V2.0 (deprecated)](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMidiKliK4x4-V2-SYSEX-documentation)
 
-[Sysex for firmware V2.5](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMidiKliK4x4-V2-SYSEX-documentation)
+[Sysex for firmware V2.5](https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/UMK-4X4-SYSEX-IPL.TXT)
 
 
-[About the bus mode](https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/UMK-4X4-SYSEX-IPL.TXT)
+[About the bus mode](https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE)
 
 
 
