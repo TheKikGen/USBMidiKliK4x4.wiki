@@ -1,4 +1,4 @@
-[Midisolutions](http://www.midisolutions.com) midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive.  
+[Midisolutions](http://www.midisolutions.com) midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive, and need a 5V line on the DIN midi line due to auto-powering, that most recent equipment are not able to provide.
 
 <img width="250"  border="50" src="http://www.midisolutions.com/mvqth.jpg"  />
 
