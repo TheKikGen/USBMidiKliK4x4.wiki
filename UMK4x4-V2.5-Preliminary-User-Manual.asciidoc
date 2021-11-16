@@ -123,9 +123,9 @@ ddddd
 Typical setup
 -------------
 
-Ableton Push 2 is connected to the host computer via USB 2.0. The USB
-interface provides two MIDI ports and a display interface, which are
-used by Live and other programs to control various aspects of Push 2.
+UMK4x4 2 is connected to the host computer via USB 2.0. The USB
+interface provides three MIDI ports or a serial USB interface, which are
+used to control various aspects of UMK4X4.
 
 .Architecture Overview
 image::USB-Link-Overview.png[width="100%"]
@@ -136,16 +136,11 @@ MIDI Interface
 MIDI Interface Access
 ~~~~~~~~~~~~~~~~~~~~~
 
-Push 2 is accessed through two MIDI interfaces, each of which has an
+UMK4X4 provides three to four MIDI interfaces (and more in bus mode), each of which has an
 input and an output port. Only one application at a time can access a
-port. One port is called the *Live port* and is automatically used by
-Ableton Live to communicate with the Push 2 to implement the Push 2
-Control Surface functions. The other port is called the *User port* and
-can be used either by other applications or by Live itself for remote
-control (by MIDI-assigning the controls of Push 2 to parameters in Live)
-or to send MIDI directly into the tracks. To use the User port in Live,
-configure the MIDI preferences so that the necessary Track/Remote switches
-of port 2 are *On*:
+port. The midi 1 port is used to set special functions of UMK4x4 by using proprietary SYSEX messages. 
+These messages are ignored on other ports. 
+
 
 .Push 2 User Port Used by Live
 image::UserPortInPrefs.png[width=60%]
