@@ -142,32 +142,6 @@ port. The midi 1 port is used to set special functions of UMK4x4 by using propri
 These messages are ignored on other ports. 
 
 
-.Push 2 User Port Used by Live
-image::UserPortInPrefs.png[width=60%]
-
-To access the User port from an external application running in parallel to
-Live, turn all Track/Sync/Remote switches in the MIDI preferences for
-port 2 *Off*. Live will then release the User port, allowing
-your application to open it.
-
-The names of the MIDI ports depend on the operating system and may vary.
-The following table shows some typical names:
-
-.MIDI Port Names
-[cols="16%,10%,37%,37%",options="header"]
-|===
-| OS          | Port | Input                           | Output
-.2+|Windows 7 | Live | Ableton Push 2 __nn__           | Ableton Push 2 __nn__
-              | User | MIDIIN2 (Ableton Push 2) __nn__ | MIDIOUT2 (Ableton Push 2) __nn__
-.2+|MacOSX    | Live | Ableton Push 2 Live Port        | Ableton Push 2 Live Port
-              | User | Ableton Push 2 User Port        | Ableton Push 2 User Port
-.2+|Linux     | Live | Ableton Push 2 __nn__:0         | Ableton Push 2 __nn__:0
-              | User | Ableton Push 2 __nn__:1         | Ableton Push 2 __nn__:1
-|===
-
-__nn__ is an arbitrary number or blank
-
-The MIDI mode selects over which port MIDI is sent or received. See <<MIDI Mode>>.
 
 [id="MIDI Messages"]
 MIDI Messages
