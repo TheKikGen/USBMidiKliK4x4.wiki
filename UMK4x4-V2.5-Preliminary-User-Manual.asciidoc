@@ -226,14 +226,9 @@ respective chapters.
 
 
 |+0x11 0x00+ | |Slot operations (copy/clear/attach/detach) .2+|<<Midi transformation pipelines settings>>
-|+0x11 0x01+ | |Pipe operations (add, insert,replace,clear,bypass)
-
-
+|+0x11 0x01+ | |Pipe operations (add/insert/replace/clear/bypass)
 |===
 
-
-
--------------------------------------------------------------------------------
 
 
 [id="MIDI Mode"]
