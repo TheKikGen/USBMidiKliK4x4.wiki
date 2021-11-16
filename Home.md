@@ -20,6 +20,9 @@ Needing more midi jacks, I bought a second Miditech interface, but I discovered 
           <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/The-Miditech-Midiplus-4x4-hack-and-STM32Duino">The Miditech/Midiplus hack story</a></strong>
         </li>
         <li class="Box-row">
+   <li class="Box-row">
+          <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE">About the bus mode</a></strong>
+        </li>
           <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/Build-UsbMidiKlik4x4-from-sources">Build UMK4x4 from sources</a></strong>
         </li>
         <li class="Box-row">
@@ -27,9 +30,6 @@ Needing more midi jacks, I bought a second Miditech interface, but I discovered 
         </li>
         <li class="Box-row">
           <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/UMK-4X4-SYSEX-IPL.TXT">Sysex implementation for firmware V2.5</a></strong>
-        </li>
-   <li class="Box-row">
-          <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE">About the bus mode</a></strong>
         </li>
     </ul>
 
