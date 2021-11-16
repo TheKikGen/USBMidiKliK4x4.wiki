@@ -143,41 +143,8 @@ These messages are ignored on other ports.
 
 
 
-[id="MIDI Messages"]
-MIDI Messages
-~~~~~~~~~~~~~
 
-Standard MIDI messages are used for the basic Push 2 functions.
-Details are given in the linked chapters.
 
-[cols="18%,14%,22%,30%,16%",options="header"]
-|===
-| Message              | Status Byte          | Data Bytes            | Function/Event               | Chapter
-.4+| Note on        .4+| ++0x90 ... 0x9F++ .4+| ++0nnnnnnn 0vvvvvvv++ | set LED color                | <<LEDs>>
-                                                                      | pad pressed                  | <<Pads>>
-                                                                      | encoder touched/released     | <<Encoders>>
-                                                                      | touch strip touched/released | <<Touch Strip>>
-| Note off             | ++0x80++             | ++0nnnnnnn 00000000++ | pad released                 | <<Pads>>
-.5+| Control change .5+| ++0xB0 ... 0xBF++ .5+| ++0nnnnnnn 0vvvvvvv++ | set LED color                | <<LEDs>>
-                                                                      | button pressed/released      | <<Buttons>>
-                                                                      | encoder turned               | <<Encoders>>
-                                                                      | pedal position               | <<Pedals>>
-                                                                      | touch strip position         | <<Touch Strip>>
-| Pitch bend          | ++0xE0++              | ++0q000000 0ppppppp++ | touch strip position         | <<Touch Strip>>
-| Channel Pressure    | ++0xD0++              | ++0vvvvvvv         ++ | global pad aftertouch        | <<Aftertouch>>
-| Poly Key Pressure   | ++0xA0++              | ++0nnnnnnn 0vvvvvvv++ | individual pad aftertouch    | <<Aftertouch>>
-|===
-
-[id="MIDI Mapping"]
-MIDI Mapping
-~~~~~~~~~~~~
-
-The figure below shows the note and controller numbers sent by
-control elements of Push 2 when pressed or turned. The same numbers are
-sent by Live to set the respective LEDs.
-
-.MIDI Mapping
-image::MidiMapping.png[width="100%"]
 
 [id="Sysex Commands"]
 Sysex Commands
@@ -240,65 +207,32 @@ respective chapters.
 |+0x06 0x08+ | |Reboot in configuration mode
 
 |+0x0B 0x00+ | |Set USB product string .2+|<<0x0B USB settings>>
-|+0x0B 0x00+ | |Set USB vendor id and product id
+|+0x0B 0x01+ | |Set USB vendor id and product id
 
-|+0x0C 0x00+ | |Enable/disable midi clock .2+|<<0x0C Midi Clock settings>>
+|+0x0C 0x00+ | |Enable/disable midi clock .3+|<<0x0C Midi Clock settings>>
 |+0x0C 0x01+ | |Set midi clock bpm
 |+0x0C 0x02+ | |Enable/disable Midi Time Clock
 
-|+0x06+ | |Set LED Brightness .2+|<<Global LED Brightness>>
-|+0x07+ |yes|Get LED Brightness
-|+0x08+ | |Set Display Brightness .2+|<<Display Backlight>>
-|+0x09+ | |Get Display Brightness
-|+0x0A+ |yes|Set MIDI Mode |<<MIDI Mode>>
-|+0x0B+ | |Set LED PWM Frequency Correction |<<PWM Frequency>>
-|+0x13+ |yes|Sample Pedal Data |<<Pedal Sampling>>
-|+0x14+ | |Set LED White Balance .2+|<<White Balance>>
-|+0x15+ |yes|Get LED White Balance
-|+0x17+ | |Set Touch Strip Configuration .3+|<<Touch Strip>>
-|+0x18+ |yes|Get Touch Strip Configuration
-|+0x19+ | |Set Touch Strip LEDs
-|+0x1A+ |yes|Request Statistics |<<Statistics>>
-|+0x1B+ | |Set Pad Parameters |<<Pad Parameters>>
-|+0x1D+ |yes|Read 400g Pad Values From Flash |<<Individual Pad Calibration>>
-|+0x1E+ | |Set Aftertouch Mode .2+|<<Aftertouch>>
-|+0x1F+ |yes|Get Aftertouch Mode
-|+0x20+ | |Set Pad Velocity Curve Entry .2+|<<Velocity Curve>>
-|+0x21+ |yes|Get Pad Velocity Curve Entry
-|+0x22+ | |Set Temporary 400g Pad Values |<<Individual Pad Calibration>>
-|+0x23+ |yes|Flash LED White Balance|<<White Balance>>
-|+0x28+ | |Select Pad Settings .2+|<<Pad Settings>>
-|+0x29+ |yes|Get Selected Pad Settings
-|+0x30+ | |Configure Pedal .3+|<<Pedal Configuration>>
-|+0x31+ | |Set Pedal Curve Limits
-|+0x32+ | |Set Pedal Curve Entries
+|+0x0E 0x00+ | |Reset to default .4+|<<0x0E Intelligent thru mode settings>>
+|+0x0E 0x01+ | |Disable
+|+0x0E 0x02+ | |Set USB idle
+|+0x0E 0x03+ | |Set jack routing
+
+|+0x0F 0x00+ | |Reset to default .2+|<<Midi routing settings>>
+|+0x0F 0x01+ | |Set midi port routing 
+
+|+0x10 0x00+ | |Enable bus mode .2+|<<Bus mode settings>>
+|+0x10 0x01+ | |Set device Id
+
+
+|+0x11 0x00+ | |Slot operations (copy/clear/attach/detach) .2+|<<Midi transformation pipelines settings>>
+|+0x11 0x01+ | |Pipe operations (add, insert,replace,clear,bypass)
+
+
 |===
 
 
 
-0E Intelligent thru mode settings
-    00 Reset to default
-    01 Disable
-    02 set USB idle
-    03 Set jack routing
-0F Midi routing settings
-    00 Reset to default
-    01 set midi port routing
-10 Bus mode settings
-    00 Enable bus mode
-    01 Set device Id
-11 Midi transformation pipelines settings
-   Slot operations
-    00 00 Copy slot
-    00 01 Clear slot
-    00 02 Attach/detach port to slot
-   Pipe operations
-    01 00 Add pipe
-    01 01 Insert pipe
-    01 02 Replace pipe
-    01 03 Clear pipe by index
-    01 04 Clear pipe by id
-    01 05 pipe bypass
 -------------------------------------------------------------------------------
 
 
