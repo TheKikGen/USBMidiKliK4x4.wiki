@@ -225,21 +225,11 @@ Command List
 This is the list of sysex commands. The details are given in the
 respective chapters.
 
-All unused command IDs are reserved. Some commands are undocumented,
-as they may destroy calibration data which was gathered by measurements in the
-factory and saved in the Push 2 flash memory. Some diagnostic features
-are not specified, because they might be changed by Ableton whenever needed,
-are not tested as thoroughly as the documented functions, and usually put
-an extra burden on the device that could compromise some of the regular
-functions. Please, don't try to program the Push 2 MIDI/Display interface
-yourself if you can't make sure that reserved commands and
-arguments are avoided.
-
 .Command List
 [cols="15%,15%,40%,30%",options="header"]
 |===
 |Command ID|Sends Reply|Command Name|Chapter
-|+0x03+ | |Set LED Color Palette Entry .3+|<<RGB LED Color Processing>>
+|+0x05+ |yes|Configuration sysex dump .3+|<<Get the current configuration dump as SYSEX commands>>
 |+0x04+ |yes|Get LED Color Palette Entry
 |+0x05+ | |Reapply Color Palette
 |+0x06+ | |Set LED Brightness .2+|<<Global LED Brightness>>
@@ -270,6 +260,47 @@ arguments are avoided.
 |+0x32+ | |Set Pedal Curve Entries
 |===
 
+05 Configuration sysex dump
+06 Global functions
+    00 Hardware reset
+    01 Identity request
+    02 Sysex acknowledgment toggle
+    03 Sysex acknowledgment
+    04 Factory settings
+    05 Clear all (midi, Ithru routing rules and pipelines..)
+    06 Save settings to flash memory
+    08 Reboot in configuration mode
+0B USB device settings
+    00 Set USB product string
+    01 Set USB vendor id and product id
+0C Midi Clock settings
+    00 Enable/disable midi clock
+    01 Set midi clock bpm
+    02 Enable/disable Midi Time Clock
+0E Intelligent thru mode settings
+    00 Reset to default
+    01 Disable
+    02 set USB idle
+    03 Set jack routing
+0F Midi routing settings
+    00 Reset to default
+    01 set midi port routing
+10 Bus mode settings
+    00 Enable bus mode
+    01 Set device Id
+11 Midi transformation pipelines settings
+   Slot operations
+    00 00 Copy slot
+    00 01 Clear slot
+    00 02 Attach/detach port to slot
+   Pipe operations
+    01 00 Add pipe
+    01 01 Insert pipe
+    01 02 Replace pipe
+    01 03 Clear pipe by index
+    01 04 Clear pipe by id
+    01 05 pipe bypass
+-------------------------------------------------------------------------------
 
 
 [id="MIDI Mode"]
