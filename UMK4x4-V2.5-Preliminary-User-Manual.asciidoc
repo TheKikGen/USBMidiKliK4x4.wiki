@@ -229,9 +229,8 @@ respective chapters.
 [cols="15%,15%,40%,30%",options="header"]
 |===
 |Command ID|Sends Reply|Command Name|Chapter
-|+0x05+ |yes|Configuration sysex dump |<<Get the current configuration dump as SYSEX commands>>
-|+0x06+ |yes|Global functions .9+|<<Global UMK configuration>>
-|+0x06 0x00+ | |Hardware reset
+|+0x05+ |yes|Configuration sysex dump |<<0x05 Configuration dump as SYSEX commands>>
+|+0x06 0x00+ | |Hardware reset .8+|<<0x06 Global UMK configuration>>
 |+0x06 0x01+ | |Identity request
 |+0x06 0x02+ | |Sysex acknowledgment toggle
 |+0x06 0x03+ | |Sysex acknowledgment
@@ -239,6 +238,14 @@ respective chapters.
 |+0x06 0x05+ | |Clear all midi, Ithru routing rules and pipelines
 |+0x06 0x06+ | |Save settings to flash memory
 |+0x06 0x08+ | |Reboot in configuration mode
+
+|+0x0B 0x00+ | |Set USB product string .2+|<<0x0B USB settings>>
+|+0x0B 0x00+ | |Set USB vendor id and product id
+
+|+0x0C 0x00+ | |Enable/disable midi clock .2+|<<0x0C Midi Clock settings>>
+|+0x0C 0x01+ | |Set midi clock bpm
+|+0x0C 0x02+ | |Enable/disable Midi Time Clock
+
 |+0x06+ | |Set LED Brightness .2+|<<Global LED Brightness>>
 |+0x07+ |yes|Get LED Brightness
 |+0x08+ | |Set Display Brightness .2+|<<Display Backlight>>
@@ -267,22 +274,8 @@ respective chapters.
 |+0x32+ | |Set Pedal Curve Entries
 |===
 
-06 Global functions
-    00 Hardware reset
-    01 Identity request
-    02 Sysex acknowledgment toggle
-    03 Sysex acknowledgment
-    04 Factory settings
-    05 Clear all (midi, Ithru routing rules and pipelines..)
-    06 Save settings to flash memory
-    08 Reboot in configuration mode
-0B USB device settings
-    00 Set USB product string
-    01 Set USB vendor id and product id
-0C Midi Clock settings
-    00 Enable/disable midi clock
-    01 Set midi clock bpm
-    02 Enable/disable Midi Time Clock
+
+
 0E Intelligent thru mode settings
     00 Reset to default
     01 Disable
