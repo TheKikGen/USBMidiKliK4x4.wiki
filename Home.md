@@ -19,7 +19,7 @@ Needing more midi jacks, I bought a second Miditech interface, but I discovered 
         <li class="Box-row">
           <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/The-Miditech-Midiplus-4x4-hack-and-STM32Duino">The Miditech/Midiplus hack story</a></strong>
         </li>
-        <li class="Box-row">
+    
    <li class="Box-row">
           <strong><a class="d-block" href="https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE">About the bus mode</a></strong>
         </li>
