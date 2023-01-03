@@ -8,7 +8,7 @@ To hack the Miditech interface, I had to remove some resistors on the motherboar
 
 **UPDATE :** Not tested, but it is probably faster to solder a connector at CN1 and to use an STLINKV2 stick to flash the firmware.
 If you don't have a STLINK usb stick, the procedure stays the same.
-
+***
 
 
 You need to modify the board to enable the internal bootloader of the STM32F103.  
