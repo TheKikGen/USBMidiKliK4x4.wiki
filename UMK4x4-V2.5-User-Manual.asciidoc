@@ -365,6 +365,8 @@ If no out ports list passed, the entire out type will be cleared.
 0x0F Midi routing
 ^^^^^^^^^^^^^^^^^
 
+Please check the following routing example if needed : https://github.com/TheKikGen/USBMidiKliK4x4/wiki/How-to-get-a--TriThru-%C3%A0-la-Midisolutions
+
 -------------------------------------------------------------------------------
 0F 00 Reset to default
 F0 77 77 78 0F 00 F7
