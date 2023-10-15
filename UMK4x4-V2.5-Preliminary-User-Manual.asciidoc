@@ -379,6 +379,8 @@ A virtual port can't be routed to another virtual port.
 0x10 Bus mode
 ^^^^^^^^^^^^^
 
+Regarding bud mode, please refer to https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE
+
 -------------------------------------------------------------------------------
 10 00 Enable/disable bus mode
 F0 77 77 78 10 00 < enable:1 | disable:0 > F7
