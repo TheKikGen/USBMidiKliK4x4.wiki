@@ -252,8 +252,8 @@ SYSEX messages detail
 ~~~~~~~~~~~~~~~~~~~~~
 
 [id="0x05 Configuration dump as SYSEX commands"]
-Command id 0x05 : Configuration dump as SYSEX commands
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+0x05 : Configuration dump as SYSEX commands
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 -------------------------------------------------------------------------------
 05 Configuration sysex dump
 F0 77 77 78 05 <dump address:nn nn nn nn> F7
