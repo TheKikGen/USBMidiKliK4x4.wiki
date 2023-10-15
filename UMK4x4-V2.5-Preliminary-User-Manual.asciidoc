@@ -251,11 +251,9 @@ This is the list of sysex commands. The details are given in the respective sect
 SYSEX messages detail
 ~~~~~~~~~~~~~~~~~~~~~
 
-[id="0x05 Configuration dump as SYSEX commands"]
 0x05 : Configuration dump as SYSEX commands
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 -------------------------------------------------------------------------------
-05 Configuration sysex dump
 F0 77 77 78 05 <dump address:nn nn nn nn> F7
 
 -------------------------------------------------------------
@@ -275,8 +273,11 @@ Clock #: 0-8    in port: 0-F
 port type : cable = 0 | jack = 1 | virtual:2 | ithru = 3
 
 -------------------------------------------------------------------------------
-06 Global functions
 
+0x06 Global UMK functions
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-------------------------------------------------------------------------------
 06 00 Hardware reset
 F0 77 77 78 06 0A F7
 
@@ -306,8 +307,11 @@ F0 77 77 78 06 08 F7
 F0 77 77 78 06 09 F7
 
 -------------------------------------------------------------------------------
-0B USB device settings
 
+0x0B USB device settings
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+-------------------------------------------------------------------------------
 0B 00 Set USB product string
 F0 77 77 78 0B 00 <usb product string not accentuated> F7
 
@@ -315,8 +319,11 @@ F0 77 77 78 0B 00 <usb product string not accentuated> F7
 F0 77 77 78 0B 01 <vendor id:nn nn nn nn> <product id:nn nn nn nn> F7
 
 -------------------------------------------------------------------------------
-0C Midi Clock settings
 
+0x0C Midi Clock settings
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+-------------------------------------------------------------------------------
 0C 00 Enable/disable midi clock
 F0 77 77 78 0C 00 <clock #:0-3> <disable:0 enabled:1> F7
 
@@ -334,8 +341,10 @@ the flash memory after the execution of the sysex command.
 However, the global function "Save settings" (06) can be used to save clocks.
 
 -------------------------------------------------------------------------------
-0E Intelligent thru
 
+0x0E Intelligent thru
+^^^^^^^^^^^^^^^^^^^^^
+-------------------------------------------------------------------------------
 0E 00 Reset to default
 F0 77 77 78 0E 00 F7
 
@@ -352,8 +361,11 @@ If only jackin is passed, this toggle on/off IThru if output ports exist.
 If no out ports list passed, the entire out type will be cleared.
 
 -------------------------------------------------------------------------------
-0F Midi routing
 
+0x0F Midi routing
+^^^^^^^^^^^^^^^^^
+
+-------------------------------------------------------------------------------
 0F 00 Reset to default
 F0 77 77 78 0F 00 F7
 
@@ -363,8 +375,11 @@ port type : cable = 0 |jack=1 | virtual=2   port : 0-F out ports list is optiona
 A virtual port can't be routed to another virtual port.
 
 -------------------------------------------------------------------------------
-10 Bus mode
 
+0x10 Bus mode
+^^^^^^^^^^^^^
+
+-------------------------------------------------------------------------------
 10 00 Enable/disable bus mode
 F0 77 77 78 10 00 < enable:1 | disable:0 > F7
 The device will reboot after the command if bus state changed.
@@ -375,8 +390,11 @@ deviceid must be set to 4 when master.
 The device will reboot after the command if id changed.
 
 -------------------------------------------------------------------------------
-11 Transformation pipelines
 
+0x11 Transformation pipelines
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-------------------------------------------------------------------------------
 00 Slot operation
 -----------------
 11 00 00 slot copy
@@ -487,3 +505,5 @@ F0 77 77 78 11 01 05 <slot:1-8> <pipe index:nn> <no bypass:0 | bypass:1> F7
 | activeSensingStatus   | 0X1E |
 | systemResetStatus     | 0X1F |
 --------------------------------
+
+-------------------------------------------------------------------------------
