@@ -364,9 +364,7 @@ If no out ports list passed, the entire out type will be cleared.
 
 0x0F Midi routing
 ^^^^^^^^^^^^^^^^^
-
-Please check the following routing example if needed :  
-https://github.com/TheKikGen/USBMidiKliK4x4/wiki/How-to-get-a--TriThru-%C3%A0-la-Midisolutions
+Refer also to appendix 1 for more examples.
 
 -------------------------------------------------------------------------------
 0F 00 Reset to default
@@ -381,8 +379,7 @@ A virtual port can't be routed to another virtual port.
 
 0x10 Bus mode
 ^^^^^^^^^^^^^
-
-Regarding bus mode, please refer to https://github.com/TheKikGen/USBMidiKliK4x4/wiki/USBMIDIKLIK-BUS-MODE
+Regarding bus mode, please refer also to appendix 2.
 
 -------------------------------------------------------------------------------
 10 00 Enable/disable bus mode
@@ -678,7 +675,7 @@ image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/USBMIDIKLIK-I
 From the V2.5 of the UMK4x4 firmware, it is possible to stack until 5 boards, each hosting a Bluepill , to aggregate them to a one virtual 15x15 ports interface.  From the computer, it is seen as a true 16x16 i/o ports, able to address 15x15 midi i/o jacks.  It is possible to route any of the inputs ports to any of the outputs ports, and the configuration menu allows an easy and rapid setup.
 
 image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg?raw=true[width=30%]
-_The first UMK4x4 prototype with 5 bluepill boards I use everyday _
+_The first UMK4x4 prototype with 5 bluepill boards in bus mode I use everyday_
 
 Characteristics of the bus mode
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
