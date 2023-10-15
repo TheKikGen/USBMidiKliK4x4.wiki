@@ -381,7 +381,7 @@ The second step consists in defining what will be the transformation sequence, b
 
 image::https://raw.githubusercontent.com/wiki/TheKikGen/USBMidiKliK4x4/pipelines/pipelines1.jpg[pipelinemap]
 
-Pipes are the following (see table below for more details):
+Pipes are the following (see tables below for more details):
 
 [cols=",",options="header"]
 |===
@@ -397,6 +397,8 @@ Pipes are the following (see table below for more details):
 |KBSPLIT|Keyboard split
 |VLSPLIT|Velocity split
 |===
+
+Pipes can be repeated within the same slot. For example, if you need to split your midi keyboard to 4 different areas, you can add 2 KBSLPIT pipes in the same slot, so notes will be affected to 4 different midi out channels.
 
 Sysex transformation commands :
 -------------------------------------------------------------------------------
