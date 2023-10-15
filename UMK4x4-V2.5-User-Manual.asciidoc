@@ -104,31 +104,7 @@ Some units are currently available at Tindie :
 image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png[width=10%]
 https://www.tindie.com/products/thekikgenlabs/usb-midi-interface-3-io-with-routing-features/
 
-A variant version of this PCB without DIN jacks is available, to allow a deported DIN 5 rail. 
-Contact me for more details.
 
-image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/20191215_173355.jpg[width=50%]
-
-Installation
-------------
-
-Uploading th TKG-HID bootloader firmware
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-dddddd
-
-Uploading the UMK4x4 2.5 firmware
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-ddddd
-
-Typical setup
--------------
-
-UMK4x4 2 is connected to the host computer via USB 2.0. The USB
-interface provides three MIDI ports or a serial USB interface, which are
-used to control various aspects of UMK4X4.
-
-.Architecture Overview
-image::USB-Link-Overview.png[width="100%"]
 
 MIDI Interface
 --------------
@@ -140,11 +116,6 @@ UMK4X4 provides three to four MIDI interfaces (and more in bus mode), each of wh
 input and an output port. Only one application at a time can access a
 port. The midi 1 port is used to set special functions of UMK4x4 by using proprietary SYSEX messages. 
 These messages are ignored on other ports. 
-
-
-
-
-
 
 [id="Sysex Commands"]
 Sysex Commands
@@ -510,8 +481,24 @@ F0 77 77 78 11 01 05 <slot:1-8> <pipe index:nn> <no bypass:0 | bypass:1> F7
 
 -------------------------------------------------------------------------------
 
-Appendix 1: Routing example. A "TriThru" à la Midi Solution
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Appendices
+-----------
+
+Typical UMK4x4 setup
+~~~~~~~~~~~~~~~~~~~~
+
+UMK4x4 is connected to the host computer via USB 2.0. The USB interface provides three MIDI ports or a serial USB interface, which are
+used to control various aspects of UMK4X4.
+
+Firmware upgrade (from 2.5 version)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+To be done.
+
+* Upgrading with the KG-HID bootloader firmware
+* Upgrading without bootloader
+
+Routing example. A "TriThru" à la Midi Solution
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 http://www.midisolutions.com[Midisolutions] midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive, and need a true 5V voltage on the DIN midi line due to "auto-powering", that most recent equipment are not able to provide.
 
@@ -667,8 +654,8 @@ or directly from your preferred midi software, with a SYSEX command :
 F0 77 77 78 0E 03 00 0F 00 01 02 F7
 -------------------------------------------------------------------------------
 
-Appendix 2: Bus mode
-~~~~~~~~~~~~~~~~~~~~
+Bus mode
+~~~~~~~~
 
 image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/USBMIDIKLIK-I2C-BUS-MODE.jpg?raw=true[width=80%]  
 
