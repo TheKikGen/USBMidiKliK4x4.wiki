@@ -335,7 +335,7 @@ If no out ports list passed, the entire out type will be cleared.
 
 0x0F Midi routing
 ^^^^^^^^^^^^^^^^^
-Refer also to appendix 1 for more examples.
+Refer also to appendices for more examples.
 
 -------------------------------------------------------------------------------
 0F 00 Reset to default
@@ -350,7 +350,7 @@ A virtual port can't be routed to another virtual port.
 
 0x10 Bus mode
 ^^^^^^^^^^^^^
-Regarding bus mode, please refer also to appendix 2.
+Regarding bus mode, please refer also to appendices.
 
 -------------------------------------------------------------------------------
 10 00 Enable/disable bus mode
