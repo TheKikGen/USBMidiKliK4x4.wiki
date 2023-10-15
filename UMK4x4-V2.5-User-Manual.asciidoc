@@ -61,16 +61,18 @@ Features
 
 [cols="50%,50%"]
 |===
-|16 MIDI IN / 16 MIDI OUT Support | Support 15 JACK IN / 15 JACK OUT in bus mode
+|16 MIDI USB IN / OUT | 16 USB ports available from the host. Support 15 physical JACK IN / 15 JACK OUT in bus mode.
+|8 virtual ports | 8 internal virtual ports available for routing purpose
+|4 midi clock generators | Support until 4 internal midi clocks / Midi Time code (MTC) 
+|Full remote Configuration | Configuration by SYSEX commands and/or and interactive menu from a serial USB terminal
+|Large Sysex flow support | Unbuffered SYSEX processed on the fly allowing unlimited messages size
 | Complex routing rules | Configurables by sysex or from an interactive user menu; allowing MIDI MERGE, SPLIT easily on any ports available. Ability to route any USB IN to any USB OUT/ MIDI OUT. 
-| Midi messages filtering | channel voice, system common, realtime, sysex
 | Midi messages transformation engine | Powerfull "pipeline" feature allowing to modify an incoming midi message within a chain of transformation functions, e.g., transpose notes, split, map channel to another, map CC to another, etc....
-| Configuration with SYSEX and/or and interactive menu from a serial USB terminal | Sysex to switch to configuration menu serial mode instead of MIDI USB.  Hardware reset remotely by Sysex.  
-|Support of big SYSEX dump files transmission | Unlimited size , unbuffered, processed on the fly sysex 
 | USB identification customization | USB device ProductStringName, Vendor and Product Ids can be changed easily by the user
 | STANDALONE Mode | MIDI routing without connecting any host to the USB
 | Intellithru mode | Possibility to define a second level of routing rules automatically activated when USB is idle or unavailable after a certain delay
 | Stackable interfaces | Until 5 interfaces can be "stacked" in "bus mode" , to get 6x6, 9x9, 15x15 physical midi ports and 16x16 USB.
+| STM32F103 full support | STM32F103C8 / STM32F103CB / STM32F103RB / STM32F103RC uC support. Bluepill and Miditech 4x4 board support.
 |===
 
 UMK4X4 can be used in two ways : the USB host mode or the standalone mode. 
@@ -335,8 +337,14 @@ If no out ports list passed, the entire out type will be cleared.
 
 0x0F Midi routing
 ^^^^^^^^^^^^^^^^^
-Refer also to appendices for more examples.
+Refer also to appendices for more examples. 
+Any IN port can be routed to any OUT port. 
+4 Midi clock generator / 8 virtual ports are available within the routing engine.  
+Below is an overview of the possible paths for a midi message packet, coming from a physical in port to a physical out port :
 
+image::https://raw.githubusercontent.com/wiki/TheKikGen/USBMidiKliK4x4/pipelines/umk4x4-routing-engine-overview.jpg[routingmap]
+
+Sysex routing commands : 
 -------------------------------------------------------------------------------
 0F 00 Reset to default
 F0 77 77 78 0F 00 F7
@@ -366,7 +374,13 @@ The device will reboot after the command if id changed.
 
 0x11 Transformation pipelines
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The "pipeline" feature allows you to apply transformation of an incoming midi message through a chain (a "slot) of transformation functions (a "pipe"), e.g., transpose notes, split, map channel to another, map CC to another, etc...   
 
+New pipes can be easily added in order to obtain complex midi transformations without degrading performances.
+
+image::https://raw.githubusercontent.com/wiki/TheKikGen/USBMidiKliK4x4/pipelines/pipelines1.jpg[pipelinemap]
+
+Sysex transformation commands :
 -------------------------------------------------------------------------------
 00 Slot operation
 -----------------
