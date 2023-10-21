@@ -437,18 +437,18 @@ This pipeline allows you to choose a predefined velocity curve between 6 presets
 
 image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-Velocity%20curves%20presets.png?raw=true[width=60%]
 
-Preset intervals values (xIn,yOut points) :
-[cols=",,,,",options="header"]
+Preset midi velocity xIn,yOut values :
+[cols=",,,,,,",options="header"]
 |===
-| # | 1. Compressed for hard players | 2. Medium velocity : compressed dynamics | 3. Compresser/Expander : Low values then high | 4. Low Velo 1 : Extreme compression; Low values
-|1 | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ]
-|2 | [ 32 , 16  ] | [ 16 , 48  ] | [ 13 , 29  ] | [ 8  , 8   ]
-|3 | [ 64 , 32  ] | [ 95 , 64  ] | [ 105, 37  ] | [ 32 , 8   ]
-|4 | [ 95 , 64  ] | [ 127, 127 ] | [ 117, 70  ] | [ 64 , 24  ]
-|5 | [ 127, 127 ] |              | [ 127, 127 ] | [ 84 , 43  ]
-|6 | [ 127, 127 ] |              |              | [ 111, 79  ]
-|7 | [ 127, 127 ] |              |              | [ 117, 121 ]
-|8 | [ 127, 127 ] |              |              | [ 127, 127 ]
+| # | 1. Compressed for hard players | 2. Medium velocity : compressed dynamics | 3. Compresser/Expander : Low values then high | 4. Low Velo 1 : Extreme compression; Low values | 5. Low Velo 2 : Extreme compression; Low values | 6. Compressed : Top and bottom ends cut
+|1 | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ]
+|2 | [ 32 , 16  ] | [ 16 , 48  ] | [ 13 , 29  ] | [ 8  , 8   ] | [ 8  , 8   ] | [ 6  , 24  ]
+|3 | [ 64 , 32  ] | [ 95 , 64  ] | [ 105, 37  ] | [ 32 , 8   ] | [ 48 , 8   ] | [ 56 , 35  ]
+|4 | [ 95 , 64  ] | [ 127, 127 ] | [ 117, 70  ] | [ 64 , 24  ] | [ 68 , 19  ] | [ 95 , 57  ]
+|5 | [ 127, 127 ] |              | [ 127, 127 ] | [ 84 , 43  ] | [ 92 , 40  ] | [ 119, 86  ]
+|6 | [ 127, 127 ] |              |              | [ 111, 79  ] | [ 111, 79  ] | [ 122, 121 ]
+|7 |              |              |              | [ 117, 121 ] | [ 117, 121 ] | [ 127, 127 ]
+|8 |              |              |              | [ 127, 127 ] | [ 127, 127 ] | 
 |===
 
 
