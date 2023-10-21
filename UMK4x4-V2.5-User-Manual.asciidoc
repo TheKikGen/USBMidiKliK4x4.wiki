@@ -430,12 +430,27 @@ Intervals are defined as follows :
 This pipeline allows you to define a single linear segment of the velocity curve with 2 (midi in, midi out) pairs. You can use that to define a fully customized curve, by adding, for example, 6 VLCURV2 pipes in the same slot that will form 7 segments on top of the velocity curve. It can be combined with VLCURV1, or VLCURV3 to fine tune the resulting velocity curve. +
 The graph below shows an example combining pipes VLCURV1(40,15,80,90) and VLCURV2(120,120,127,90):
 
-image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV-Example1.png?raw=true[width=40%]
+image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV-Example1.png?raw=true[width=60%]
 
 *VLCURV3 : velocity curve presets* +
 This pipeline allows you to choose a predefined velocity curve between 6 presets : compressed for hard player, medium velocity, compresser/expander, low velocity 1 & 2, top and bottom ends cut.
 
-image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-Velocity%20curves%20presets.png?raw=true[width=40%]
+image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-Velocity%20curves%20presets.png?raw=true[width=60%]
+
+Preset intervals values (xIn,yOut points) :
+[cols=",,,,",options="header"]
+|===
+| # | 1. Compressed for hard players | 2. Medium velocity : compressed dynamics | 3. Compresser/Expander : Low values then high | 4. Low Velo 1 : Extreme compression; Low values
+|1 | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ] | [ 0  , 0   ]
+|2 | [ 32 , 16  ] | [ 16 , 48  ] | [ 13 , 29  ] | [ 8  , 8   ]
+|3 | [ 64 , 32  ] | [ 95 , 64  ] | [ 105, 37  ] | [ 32 , 8   ]
+|4 | [ 95 , 64  ] | [ 127, 127 ] | [ 117, 70  ] | [ 64 , 24  ]
+|5 | [ 127, 127 ] |              | [ 127, 127 ] | [ 84 , 43  ]
+|6 | [ 127, 127 ] |              |              | [ 111, 79  ]
+|7 | [ 127, 127 ] |              |              | [ 117, 121 ]
+|8 | [ 127, 127 ] |              |              | [ 127, 127 ]
+|===
+
 
 Sysex transformation commands :
 -------------------------------------------------------------------------------
