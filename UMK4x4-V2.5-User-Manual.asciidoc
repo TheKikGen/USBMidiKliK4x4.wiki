@@ -25,9 +25,10 @@ Revision History
 |===
 |Document Version  |Firmware Version |Date          |Changes
 |1.0               |2.5.0            |May. 10, 2020 |Initial Version
+|1.1               |2.5.2            |Oct. 21, 2023 |Velocity curves pipe
 |===
 
-(C) The KikGen Labs 2018-2020. 
+(C) The KikGen Labs 2018-2023. 
 
 The content of this manual serves the purpose of providing non-binding
 information only and shall not be construed as a commitment of any
@@ -396,6 +397,9 @@ Pipes are the following (see tables below for more details):
 |SLOTCHN|Chain current slot to another existing slot
 |KBSPLIT|Keyboard split
 |VLSPLIT|Velocity split
+|VLCURV1|Set 4 values of the velocity curve
+|VLCURV2|Set a single linear segment of a velocity curve
+|VLCURV3|Choose a velocity preset between 6 presets
 |===
 
 Pipes can be repeated within the same slot. For example, if you need to split your midi keyboard to 4 different areas, you can add 2 KBSLPIT pipes in the same slot, so notes will be affected to 4 different midi out channels.
@@ -489,6 +493,19 @@ F0 77 77 78 11 01 05 <slot:1-8> <pipe index:nn> <no bypass:0 | bypass:1> F7
 |   09    |                    |                    |       fixed:1      |     value:0-7F     |
 |         |                    |                    |         add:2      |     value:0-7F     |
 |         |                    |                    |         sub:3      |     value:0-7F     |
+|---------+--------------------+--------------------+--------------------+--------------------|
+| VLCURV1 | value 1 : 0-7F     | value 2 : 0-7F     | value 3 :  0-7F    |  value 4 : 0-7F    |
+|   10    |                    |                    |                    |                    |
+|---------+--------------------+--------------------+--------------------+--------------------|
+| VLCURV2 |  in 1 : 0-7F       | out 1 : 0-7F       | in 2 :  in 1-7F    | out 2 : 0-7F       |
+|   11    |                    |                    |                    |                    |
+|---------+--------------------+--------------------+--------------------+--------------------|
+| VLCURV3 | Hard player   : 1  |     00 (unused)    |     00 (unused)    |     00 (unused)    |
+|   12    | Medium velo.  : 2  |                    |                    |                    |      
+|         | Comp.Expander : 3  |                    |                    |                    |     
+|         | Low velo. 1   : 4  |                    |                    |                    |    
+|         | Low velo. 2   : 5  |                    |                    |                    |    
+|         | Ends cut      : 6  |                    |                    |                    |    
 -----------------------------------------------------------------------------------------------
 
 --------------------------------
