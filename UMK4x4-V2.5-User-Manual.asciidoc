@@ -755,8 +755,7 @@ Velocity curves example : reproduce the Midisolutions Velocity Converter #39 cur
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 We'll base this example on the https://midisolutions.com/prodvel.htm[Velocity Converter] device from Midisolutions.
-This product proposes 40 velocity curves you can apply to any midi channel. + 
-Here is how to customize UMK4x4 to be able to reproduce the curve #40.
+This product proposes 40 velocity curves you can apply to any midi channel. Here is how to customize UMK4x4 to be able to reproduce the curve #40.
 
 The first step will be to map the curve to linear segments.  As shown on the following figure, the closest curve is composed of 6 line segments :
 
