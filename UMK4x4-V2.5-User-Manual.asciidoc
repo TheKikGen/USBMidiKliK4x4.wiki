@@ -757,7 +757,7 @@ Velocity curves example : reproduce the Midisolutions Velocity Converter #39 cur
 We'll base this example on the https://midisolutions.com/prodvel.htm[Velocity Converter] device from Midisolutions.
 This product proposes 40 velocity curves you can apply to any midi channel. Here is how to customize UMK4x4 to be able to reproduce the curve #40.
 
-The first step will be to map the curve to linear segments.  As shown on the following figure, the closest curve is composed of 6 line segments :
+The first step will consist in mapping the curve to linear segments. As shown on the following figure, the closest curve is composed of 6 line segments :
 
 image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-exampleVC-Midisolutions.png?raw=true[width=60%]
 
@@ -768,7 +768,8 @@ image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-examp
 5. (94,106)-(104,127)  -> Hexadecimal values are 5E 6A 68 7F
 6. (104,127)-(127,127) -> Hexadecimal values are 68 7F 7F 7F
 
-We'll use the VLCURV2 pipe to configure theses segments. VLCURV2 accepts 4 parameters, beeing a pair of (inX,outY) forming a line segment. As we need 6 segments, we'll add VLCURV2 6 times in a slot. This is done with the "add pipe" operation, having the syntax : 
+We'll use the VLCURV2 pipe to configure theses segments. VLCURV2 accepts 4 parameters, beeing a pair of (inX,outY) forming a line segment. As we need 6 segments, we'll add VLCURV2 6 times in a slot. Remember that VLCURV2 will process the original packet velocity, not the transformed one. +
+The "add pipe" Sysex operation, has the following syntax : 
 -----
 F0 77 77 78 11 01 00 <slot:1-8> <pipe id: nn> <prm: nn nn nn nn > F7" 
 -----
