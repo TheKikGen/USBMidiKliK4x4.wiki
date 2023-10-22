@@ -593,7 +593,7 @@ To be done.
 * Upgrading with the KG-HID bootloader firmware
 * Upgrading without bootloader
 
-Routing example. A "TriThru" à la Midi Solution
+Routing example. A "TriThru" à la Midisolutions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 http://www.midisolutions.com[Midisolutions] midi interfaces have acquired a solid reputation in the professional field.  They have my full respect for the high level of quality they deliver. However, these interfaces are relatively expensive, and need a true 5V voltage on the DIN midi line due to "auto-powering", that most recent equipment are not able to provide.
@@ -749,6 +749,51 @@ or directly from your preferred midi software, with a SYSEX command :
 -------------------------------------------------------------------------------
 F0 77 77 78 0E 03 00 0F 00 01 02 F7
 -------------------------------------------------------------------------------
+
+
+Velocity curves example : reproduce the Midisolutions Velocity Converter #39 curve
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+We'll base this example on the https://midisolutions.com/prodvel.htm[Velocity Converter] device from Midisolutions.
+This product proposes 40 velocity curves you can apply to any midi channel. + 
+Here is how to customize UMK4x4 to be able to reproduce the curve #40.
+
+The first step will be to map the curve to linear segments.  As shown on the following figure, the closest curve is composed of 6 line segments :
+
+image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-exampleVC-Midisolutions.png?raw=true[width=60%]
+
+1. (0,0)-(25,20)       -> Hexadecimal values are 00 00 19 14
+2. (25,20)-(48,42)     -> Hexadecimal values are 19 14 30 2A
+3. (48,42)-(72,68)     -> Hexadecimal values are 30 2A 48 44
+4. (72,68)-(94,106)    -> Hexadecimal values are 48 44 5E 6A
+5. (94,106)-(104,127)  -> Hexadecimal values are 5E 6A 68 7F
+6. (104,127)-(127,127) -> Hexadecimal values are 68 7F 7F 7F
+
+We'll use the VLCURV2 pipe to configure theses segments. VLCURV2 accepts 4 parameters, beeing a pair of (inX,outY) forming a line segment. As we need 6 segments, we'll add VLCURV2 6 times in a slot. This is done with the "add pipe" operation, having the syntax : 
+-----
+F0 77 77 78 11 01 00 <slot:1-8> <pipe id: nn> <prm: nn nn nn nn > F7" 
+-----
+Add 6 VLCURV2 (pipe #0x0B) segments to the slot 1 with sysex commands : +
+__NB : all values are hexadecimal__
+-----
+F0 77 77 78 11 01 00 01 0B 00 00 19 14 F7
+F0 77 77 78 11 01 00 01 0B 19 14 30 2A F7
+F0 77 77 78 11 01 00 01 0B 30 2A 48 44 F7
+F0 77 77 78 11 01 00 01 0B 48 44 5E 6A F7
+F0 77 77 78 11 01 00 01 0B 5E 6A 68 7F F7
+F0 77 77 78 11 01 00 01 0B 68 7F 7F 7F F7
+-----
+Attach the slot 1 to USB port #1 : this is done with the "Attach/detach port to slot" operation, having the syntax : 
+-----
+F0 77 77 78 11 00 02 < in port type> < in port: 0-F> <slot: 00-08> F7
+port type : cable = 0 | jack = 1 | virtual:2 | ithru = 3
+-----
+Our port is USB, so type is "cable" (0), midi port is 1 (cable 0), our transformation slot is 1. Send the adhoc sysex command :
+-----
+F0 77 77 78 11 00 02 00 00 01 F7
+-----
+Done ! From now, all midi events coming from USB cable 0 will pass across the slot 1, and our velocity customized curve will be applied to notes.
+
 
 Bus mode
 ~~~~~~~~
