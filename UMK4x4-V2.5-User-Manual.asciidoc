@@ -105,8 +105,6 @@ Some units are currently available at Tindie :
 image::https://d2ss6ovg47m0r5.cloudfront.net/images/tindie-logo@2x.png[width=10%]
 https://www.tindie.com/products/thekikgenlabs/usb-midi-interface-3-io-with-routing-features/
 
-
-
 MIDI Interface
 --------------
 
@@ -374,9 +372,9 @@ The device will reboot after the command if id changed.
 0x11 Transformation pipelines
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 The "pipeline" feature allows you to apply transformation of an incoming midi message through a chain (a "slot) of transformation functions (a "pipe"), e.g., transpose notes, split, map channel to another, map CC to another, etc... +   
-New pipes can be easily added in order to obtain complex midi transformations without degrading performances. +
 The first step is to attach a midi in port to slot, so all midi events will pass through the slot and undergo transformations. +
-The second step consists in defining what will be the transformation sequence, by adding pipes in the selected slot.
+The second step consists in defining what will be the transformation sequence, by adding pipes in the selected slot. Until 8 pipes can be easily chained to obtain complex midi transformations without degrading performances. +
+
 
 image::https://raw.githubusercontent.com/wiki/TheKikGen/USBMidiKliK4x4/pipelines/pipelines1.jpg[pipelinemap]
 
