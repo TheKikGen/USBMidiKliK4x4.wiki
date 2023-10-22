@@ -792,7 +792,25 @@ Our port is USB, so type is "cable" (0), midi port is 1 (cable 0), our transform
 -----
 F0 77 77 78 11 00 02 00 00 01 F7
 -----
-Done ! From now, all midi events coming from USB cable 0 will pass across the slot 1, and our velocity customized curve will be applied to notes.
+Done ! From now, all midi events coming from USB cable 0 will pass across the slot 1, and our velocity customized curve will be applied to notes.  You can check the slot 1 with the "p" command when in configuration mode :  
+-----
+PIPELINE SLOT 1 :
+
+| Idx | Pipe id    ( p1, p2, p3, p4 ) | Bypass |
+|   0 | 0B VLCURV2 ( 00, 00, 19, 14 ) |        |
+|   1 | 0B VLCURV2 ( 19, 14, 30, 2A ) |        |
+|   2 | 0B VLCURV2 ( 30, 2A, 48, 44 ) |        |
+|   3 | 0B VLCURV2 ( 48, 44, 5E, 6A ) |        |
+|   4 | 0B VLCURV2 ( 5E, 6A, 68, 7F ) |        |
+|   5 | 0B VLCURV2 ( 68, 7F, 7F, 7F ) |        |
+
+| Attached port            |          1111111 |
+|                          | 1234567890123456 |
+| Cable out                | X............... |
+| Jack in                  | ...              |
+| Jack in Ithru            | ...              |
+| Virtual in               | ........         |
+-----
 
 
 Bus mode
