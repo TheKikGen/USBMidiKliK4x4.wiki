@@ -501,6 +501,10 @@ F0 77 77 78 11 01 05 <slot:1-8> <pipe index:nn> <no bypass:0 | bypass:1> F7
 |         |  midi channel      |   include:0        |  from channel 0-F  |  to channel 0-F    |
 |         |  filter:2          |   exclude:1        |                    |                    |
 |         |                    |   select:2         |                    |                    |  
+|         +--------------------+--------------------+--------------------+--------------------|
+|         | include : keep only matching midi messages                                        |
+|         | exclude : drop matching midi messages                                             |
+|         | select  : Apply next transformation pipes in the slot only to matching messages   |
 |---------+--------------------+--------------------+--------------------+--------------------|
 | NOTECHG |    transpose+:0    |   semitone:00-7F   |     00 (unused)    |     00 (unused)    |
 |   01    |    transpose-:1    |   semitone:00-7F   |     00 (unused)    |     00 (unused)    |
@@ -771,13 +775,12 @@ image::https://github.com/TheKikGen/USBMidiKliK4x4/blob/master/doc/VLCURV3-examp
 5. (94,106)-(104,127)  -> Hexadecimal values are 5E 6A 68 7F
 6. (104,127)-(127,127) -> Hexadecimal values are 68 7F 7F 7F
 
-We'll use the VLCURV2 pipe to configure theses segments. VLCURV2 accepts 4 parameters, beeing a pair of (inX,outY) forming a line segment. As we need 6 segments, we'll add VLCURV2 6 times in a slot. Remember that VLCURV2 will process the original packet velocity, not the transformed one. +
-The "add pipe" Sysex operation, has the following syntax : 
+We'll use the VLCURV2 pipe to configure theses segments. VLCURV2 accepts 4 parameters, beeing a pair of (inX,outY) forming a line segment. As we need 6 segments, we'll add VLCURV2 6 times in a slot. Remember that VLCURV2 will process the original packet velocity, not the transformed one.  The "add pipe" Sysex operation, has the following syntax : 
 -----
 F0 77 77 78 11 01 00 <slot:1-8> <pipe id: nn> <prm: nn nn nn nn > F7" 
 -----
 
-As we want to apply transformation only on the midi channel 1, the MSGFLTR will be used to "select" packets for transformation matching the channel filter parameters.  Then we'll add 6 VLCURV2 (pipe #0x0B) segments to the slot 1 with sysex commands : +
+As we want to apply transformation only on the midi channel 1, the MSGFLTR (pipe #0x00) will be added first to the slot 1 to "select" midi packets matching the channel filter parameters.  Then we'll add 6 VLCURV2 (pipe #0x0B) segments. Sysex commands : +
 __NB : all values are hexadecimal__
 -----
 Filter select channel 1 : 
