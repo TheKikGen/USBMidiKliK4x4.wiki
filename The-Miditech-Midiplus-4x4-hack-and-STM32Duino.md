@@ -6,7 +6,7 @@ As a former AVR platform developper, I choose to use STM32DUINO to preserve a pa
 To hack the Miditech interface, I had to remove some resistors on the motherboard because they were disabling the low level bootloader thought the UART1. After an upload of a STM32DUINO generic bootloader, I was able to compile and load from the USB a "blink" hello world sketch with the Arduino standard IDE.
 ***
 
-**UPDATE :** Not tested, but it is probably faster to solder a connector at CN1 and to use an STLINKV2 stick to flash the firmware.
+**UPDATE :** Not tested, but it is probably faster to solder a connector at CN11 and to use an STLINKV2 stick to flash the firmware.
 If you don't have a STLINK usb stick, the procedure stays the same.
 ***
 
