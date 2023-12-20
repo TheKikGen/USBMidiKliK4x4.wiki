@@ -616,7 +616,7 @@ Step by Step guide
 
 . Connect the board to the USB plug of your computer
 . Open your preferred midi software (e.g. MidiOx), and open the midi out port #1
-. Switch the board in configuration mode by sending the sysex  "F0 77 77 78 08 F7"
+. Switch the board in configuration mode by sending the sysex  "F0 77 77 78 06 08 F7"
 The board will disconnect and connect again in serial mode. You should see the led blinking very quickly.
 . Open a Terminal emulation (e.g. Teraterm or Screen), and open the USB serial port (check devices manager) corresponding to the USBMidiKlik board at 115200 bauds.  The following menu should appear after striking ENTER :   
 
