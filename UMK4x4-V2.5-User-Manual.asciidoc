@@ -351,7 +351,8 @@ F0 77 77 78 0F 01 <in port type> <in port> <out port type>[out ports list: nn...
 port type : cable = 0 |jack=1 | virtual=2   port : 0-F out ports list is optional. 
 If no out ports given, the port routing will be canceled.
 A virtual port can't be routed to another virtual port.
-
+Previous output target ports are replaced by the list provided. 
+If no ports list provided, that will reset all routes previously defined.
 -------------------------------------------------------------------------------
 
 0x10 Bus mode
